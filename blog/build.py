@@ -52,6 +52,12 @@ CHANNELS = {
     "ch04": {"code": "CH 04", "name": "SY 수면 시네마", "handle": "@SYSleepCinema",
              "url": "https://www.youtube.com/channel/UCQ9f4FIrpnQIwbxORzqhGrA",
              "color": "var(--ch04)", "image": "assets/ch04.jpg"},
+    "ch05": {"code": "CH 05", "name": "SY 스타 아카이브", "handle": "@SYStarArchive",
+             "url": "https://www.youtube.com/channel/UCAHJJUwmkrHCFYDC9Mv7dyQ",
+             "color": "var(--ch01)", "image": "assets/ch09.jpg"},
+    "ch06": {"code": "CH 06", "name": "SY 패션 아카이브", "handle": "@SYFashionArchive",
+             "url": "https://www.youtube.com/channel/UCX1aumPhk2g0umAz_gKI4hw",
+             "color": "var(--ch02)", "image": "assets/ch10.jpg"},
 }
 
 
@@ -146,7 +152,7 @@ HEAD = """<!DOCTYPE html>
       <span class="brand-mark" aria-hidden="true">SY</span>
       <span class="brand-text">
         <strong>SY STUDIO</strong>
-        <em>Four screens · One studio</em>
+        <em>10 channels · One studio</em>
       </span>
     </a>
     <nav class="nav" aria-label="주요 메뉴">
@@ -172,10 +178,10 @@ FOOTER = """</main>
         <span class="brand-mark" aria-hidden="true">SY</span>
         <span class="brand-text">
           <strong>SY STUDIO</strong>
-          <em>Four screens · One studio</em>
+          <em>10 channels · One studio</em>
         </span>
       </a>
-      <p class="footer-line">한국어로 깊게, 무언어로 넓게. 네 개의 상영관을 가진 한국의 방송국.</p>
+      <p class="footer-line">한국어로 깊게, 무언어로 넓게. 여섯 개의 상영관과 네 개의 글로벌 채널을 가진 한국의 방송국.</p>
     </div>
     <nav class="footer-links" aria-label="채널 링크">
       <p class="footer-title">채널</p>
@@ -183,6 +189,12 @@ FOOTER = """</main>
       <a href="https://www.youtube.com/channel/UCq0125WdzNcMt5MdoaAu5gw" target="_blank" rel="noopener">CH 02 SY 비즈니스</a>
       <a href="https://www.youtube.com/channel/UCr8BV7o6IZ-FdIN7EZlhkbQ" target="_blank" rel="noopener">CH 03 SY 10초</a>
       <a href="https://www.youtube.com/channel/UCQ9f4FIrpnQIwbxORzqhGrA" target="_blank" rel="noopener">CH 04 SY 수면 시네마</a>
+      <a href="https://www.youtube.com/channel/UCAHJJUwmkrHCFYDC9Mv7dyQ" target="_blank" rel="noopener">CH 05 SY 스타 아카이브</a>
+      <a href="https://www.youtube.com/channel/UCX1aumPhk2g0umAz_gKI4hw" target="_blank" rel="noopener">CH 06 SY 패션 아카이브</a>
+      <a href="https://www.youtube.com/channel/UCnXv6MMzFD54a2e-5BjVpHA" target="_blank" rel="noopener">G1 SY Black Ledger US</a>
+      <a href="https://www.youtube.com/channel/UC2LXcavZW7vAOQSCPc4pgFA" target="_blank" rel="noopener">G2 SY Japan</a>
+      <a href="https://www.youtube.com/channel/UC0JsOY3ZYj4BHMAUMoRJsOg" target="_blank" rel="noopener">G3 SY Hindi</a>
+      <a href="https://www.youtube.com/channel/UCnB5sCWuPI7iW3n9XwZaVaw" target="_blank" rel="noopener">G4 SY 中文</a>
     </nav>
     <nav class="footer-links" aria-label="사이트">
       <p class="footer-title">사이트</p>
@@ -393,7 +405,7 @@ def build_post(site, post, posts):
         sidebar_promo = """
       <div class="box">
         <p class="label">SY STUDIO</p>
-        <p style="font-size:13.5px;color:var(--muted);margin:0 0 12px">네 개의 상영관, 하나의 방송국. 매일 18:00 편성표가 먼저 도착합니다.</p>
+        <p style="font-size:13.5px;color:var(--muted);margin:0 0 12px">열 개의 채널, 하나의 방송국. 매일 18:00 편성표가 먼저 도착합니다.</p>
         <a href="../../#schedule" style="font-size:13.5px">이번 주 편성표 보기 →</a>
       </div>"""
 
@@ -453,7 +465,7 @@ POST_BODY = """<div class="wrap">
 
         <div class="author-box">
           <span class="mark" aria-hidden="true">SY</span>
-          <p><b>SY STUDIO</b>네 개의 한국어 상영관과 네 개의 글로벌 채널을 운영하는 스튜디오입니다. 한국어로 깊게, 무언어로 넓게 — 채널 운영과 제작 과정을 이 블로그에 기록합니다.</p>
+          <p><b>SY STUDIO</b>여섯 개의 한국어 채널과 네 개의 글로벌 채널을 운영하는 스튜디오입니다. 한국어로 깊게, 무언어로 넓게 — 채널 운영과 제작 과정을 이 블로그에 기록합니다.</p>
         </div>
       </div>
 
@@ -474,6 +486,8 @@ POST_BODY = """<div class="wrap">
           <a href="https://www.youtube.com/channel/UCq0125WdzNcMt5MdoaAu5gw" target="_blank" rel="noopener" style="font-size:13px">CH 02 SY 비즈니스</a>
           <a href="https://www.youtube.com/channel/UCr8BV7o6IZ-FdIN7EZlhkbQ" target="_blank" rel="noopener" style="font-size:13px">CH 03 SY 10초</a>
           <a href="https://www.youtube.com/channel/UCQ9f4FIrpnQIwbxORzqhGrA" target="_blank" rel="noopener" style="font-size:13px">CH 04 SY 수면 시네마</a>
+          <a href="https://www.youtube.com/channel/UCAHJJUwmkrHCFYDC9Mv7dyQ" target="_blank" rel="noopener" style="font-size:13px">CH 05 SY 스타 아카이브</a>
+          <a href="https://www.youtube.com/channel/UCX1aumPhk2g0umAz_gKI4hw" target="_blank" rel="noopener" style="font-size:13px">CH 06 SY 패션 아카이브</a>
         </div>
       </div>{{SIDEBAR_PROMO}}
     </aside>
@@ -506,9 +520,9 @@ def build_index(site, posts):
     }, ensure_ascii=False)
     hv = head_values(
         site, title="SY STUDIO 블로그 — 채널 운영 · 제작기 · 편성 안내",
-        desc="네 개의 한국어 상영관과 네 개의 글로벌 채널을 운영하는 SY STUDIO의 블로그. 채널 소개, 쇼츠 전략, 비즈니스 다큐와 결정퀴즈, 수면 사운드와 AI 음원 제작기를 기록합니다.",
+        desc="여섯 개의 한국어 채널과 네 개의 글로벌 채널을 운영하는 SY STUDIO의 블로그. 채널 소개, 쇼츠 전략, 비즈니스 다큐와 결정퀴즈, 수면 사운드와 AI 음원 제작기를 기록합니다.",
         canonical=url, ogtype="website", ogtitle="SY STUDIO 블로그",
-        ogimage="assets/poster.jpg", ogimagealt="SY STUDIO — 네 개의 상영관, 하나의 방송국",
+        ogimage="assets/poster.jpg", ogimagealt="SY STUDIO — 여섯 개의 상영관, 네 개의 글로벌 채널",
         up=up, jsonld=f'<script type="application/ld+json">{jsonld}</script>')
 
     cards = []
@@ -543,7 +557,7 @@ def build_index(site, posts):
 BLOG_INDEX_BODY = """<section class="page-hero">
   <div class="wrap">
     <p class="eyebrow"><span class="dot"></span> SY STUDIO · BLOG</p>
-    <h1>네 개의 상영관,<br>하나의 방송국 기록</h1>
+    <h1>열 개의 채널,<br>하나의 방송국 기록</h1>
     <p class="lead">채널을 만들고, 편성표를 지키고, 한 곡에서 여러 개의 콘텐츠를 만드는 과정을 여기에 남깁니다.
       영상이 올라갈 때마다 <strong>제작기와 편성 안내</strong>를 함께 발행합니다. 현재 <strong>{{POST_COUNT}}편</strong>의 글이 있습니다.</p>
   </div>
@@ -565,7 +579,7 @@ BLOG_INDEX_BODY = """<section class="page-hero">
   <div class="wrap">
     <div class="section-head">
       <h2>채널별로 보기</h2>
-      <p>상영관 네 개와 글로벌 채널이 각각 다른 규칙으로 움직입니다</p>
+      <p>한국어 6채널과 글로벌 4채널이 각각 다른 규칙으로 움직입니다</p>
     </div>
     <div class="link-cards">
       <a class="link-card" href="https://www.youtube.com/channel/UCTBbLW1uMu4uUW0E-PaZ9ng" target="_blank" rel="noopener">
@@ -579,6 +593,12 @@ BLOG_INDEX_BODY = """<section class="page-hero">
       </a>
       <a class="link-card" href="https://www.youtube.com/channel/UCQ9f4FIrpnQIwbxORzqhGrA" target="_blank" rel="noopener">
         <b>CH 04 · SY 수면 시네마</b><span>매일 11:00 · 21:00 EST · 60분</span>
+      </a>
+      <a class="link-card" href="https://www.youtube.com/channel/UCAHJJUwmkrHCFYDC9Mv7dyQ" target="_blank" rel="noopener">
+        <b>CH 05 · SY 스타 아카이브</b><span>공식 기록만 다루는 스타 히스토리</span>
+      </a>
+      <a class="link-card" href="https://www.youtube.com/channel/UCX1aumPhk2g0umAz_gKI4hw" target="_blank" rel="noopener">
+        <b>CH 06 · SY 패션 아카이브</b><span>세계 패션 브랜드의 탄생과 반전</span>
       </a>
       <a class="link-card" href="https://www.youtube.com/channel/UCnXv6MMzFD54a2e-5BjVpHA" target="_blank" rel="noopener">
         <b>G1 · SY Black Ledger</b><span>영문 기업 다큐 — CH 02의 영어판</span>

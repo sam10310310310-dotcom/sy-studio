@@ -287,9 +287,22 @@ p{margin:0 0 1.1em}
 }
 @media (max-width:720px){
   body{font-size:16px}
-  .header-inner{min-height:60px}
-  .nav{gap:14px}
-  .nav a{font-size:13.5px}
+  .header-inner{min-height:60px;flex-wrap:wrap;gap:0 12px;padding-top:10px;padding-bottom:0;align-items:center}
+  .brand{order:1}
+  .brand-text strong{font-size:13px;letter-spacing:.1em}
+  .nav{
+    order:3;
+    flex-basis:100%;
+    gap:16px;
+    flex-wrap:nowrap;
+    overflow-x:auto;
+    margin:6px 0 0;
+    padding:6px 0 8px;
+    border-top:1px solid var(--line-soft);
+    -webkit-overflow-scrolling:touch;
+  }
+  .nav::-webkit-scrollbar{display:none}
+  .nav a{font-size:13.5px;white-space:nowrap;opacity:.9}
   .header-cta{display:none}
   .brand-text em{display:none}
   .page-hero{padding:44px 0 30px}

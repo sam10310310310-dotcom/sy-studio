@@ -1370,6 +1370,30 @@ a.blk:hover,a.blk:focus-visible{
   color:var(--muted-2);
 }
 
+/* back to top */
+.to-top{
+  position:fixed;
+  right:18px;
+  bottom:calc(18px + env(safe-area-inset-bottom, 0px));
+  z-index:90;
+  display:grid;
+  place-items:center;
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  border:1px solid rgba(200,162,74,.55);
+  background:rgba(10,12,17,.86);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  color:var(--gold-bright);
+  font-size:17px;
+  line-height:1;
+  box-shadow:0 12px 30px -14px rgba(0,0,0,.9);
+  transition:opacity .25s,transform .25s,border-color .25s;
+}
+.to-top:hover{border-color:var(--gold);transform:translateY(-2px)}
+.to-top[hidden]{display:none}
+
 /* ============================================================
    Reveal animation
    ============================================================ */

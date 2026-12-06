@@ -325,11 +325,21 @@ function initReveal() {
   items.forEach((el) => io.observe(el));
 }
 
+/* ---------- 맨 위로 ---------- */
+function initToTop() {
+  const btn = document.querySelector('.to-top');
+  if (!btn) return;
+  const sync = () => { btn.hidden = window.scrollY < 700; };
+  sync();
+  window.addEventListener('scroll', sync, { passive: true });
+}
+
 /* ---------- 시작 ---------- */
 document.addEventListener('DOMContentLoaded', () => {
   collectI18n();
   hydrateChannels();
   initReveal();
+  initToTop();
 
   let saved = null;
   try { saved = localStorage.getItem('sy-lang'); } catch (e) { /* ignore */ }

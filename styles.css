@@ -1160,8 +1160,63 @@ a.blk:hover,a.blk:focus-visible{
 }
 .footer-grid{
   display:grid;
-  grid-template-columns:1.4fr 1fr 1fr;
+  grid-template-columns:1.4fr 1fr 1fr 1fr;
   gap:clamp(28px,4vw,64px);
+}
+
+/* ============================================================
+   Studio link band (blog · music · quiz) on the home page
+   ============================================================ */
+.link-band{
+  border-top:1px solid var(--line-soft);
+  padding:clamp(56px,7vw,92px) 0;
+}
+.link-band .band-title{
+  font-family:var(--serif);
+  font-size:clamp(26px,3.2vw,36px);
+  font-weight:600;
+  color:var(--ivory);
+  margin:14px 0 10px;
+  line-height:1.35;
+}
+.link-band .band-lead{
+  color:var(--muted);
+  font-size:15.5px;
+  max-width:56ch;
+  margin:0;
+}
+.link-band-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+  gap:16px;
+  margin-top:30px;
+}
+.link-band-card{
+  display:block;
+  padding:22px 22px 24px;
+  border:1px solid var(--line-soft);
+  background:linear-gradient(180deg,var(--panel),var(--ink));
+  text-decoration:none;
+  transition:border-color .2s,transform .2s;
+}
+.link-band-card:hover{
+  border-color:rgba(200,162,74,.45);
+  transform:translateY(-2px);
+  text-decoration:none;
+}
+.link-band-card b{
+  display:block;
+  font-family:var(--display);
+  font-size:19px;
+  font-weight:600;
+  letter-spacing:.01em;
+  color:var(--gold-bright);
+  margin-bottom:8px;
+}
+.link-band-card span{
+  font-size:13.5px;
+  color:var(--muted);
+  line-height:1.65;
 }
 .footer-brand .brand-text strong{font-size:18px}
 .footer-line{

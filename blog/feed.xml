@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>SY STUDIO 블로그</title>
+    <link>https://sam10310310310-dotcom.github.io/sy-studio/blog/</link>
+    <atom:link href="https://sam10310310310-dotcom.github.io/sy-studio/blog/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>네 개의 상영관, 하나의 방송국. SY STUDIO의 채널·제작기·편성 안내를 정리하는 블로그.</description>
+    <language>ko</language>
+    <lastBuildDate>Sun, 06 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>수면 콘텐츠와 체류시간 — SY 수면 시네마 &amp; AI 음원 「별빛 시그널」 제작기</title>
+      <link>https://sam10310310310-dotcom.github.io/sy-studio/blog/sy-sleep-cinema-ai-music.html</link>
+      <guid isPermaLink="true">https://sam10310310310-dotcom.github.io/sy-studio/blog/sy-sleep-cinema-ai-music.html</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
+      <category>수면 · 사운드</category>
+      <description>수면 콘텐츠는 조회수가 아니라 시청 지속시간으로 성과가 납니다. SY 수면 시네마의 일곱 편 편성과 AI 음원 제작 5단계, 유통 준비 상황을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>SY 시네마 — AI 시네마틱 유튜브 스튜디오와 「별빛 시그널」 프로젝트</title>
+      <link>https://sam10310310310-dotcom.github.io/sy-studio/blog/sy-cinema-byeolbit-signal.html</link>
+      <guid isPermaLink="true">https://sam10310310310-dotcom.github.io/sy-studio/blog/sy-cinema-byeolbit-signal.html</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
+      <category>채널 소개</category>
+      <description>매일 18:00 네 개 상영관의 편성을 60초로 알리는 SY 시네마. 1호 프로젝트 「별빛 시그널」과 AI 시네마틱 영상 제작 5단계를 정리했습니다.</description>
+    </item>
+    <item>
+      <title>결정의 순간을 퀴즈로 — SY 비즈니스 다큐와 「결정퀴즈」 활용법</title>
+      <link>https://sam10310310310-dotcom.github.io/sy-studio/blog/sy-business-decision-quiz.html</link>
+      <guid isPermaLink="true">https://sam10310310310-dotcom.github.io/sy-studio/blog/sy-business-decision-quiz.html</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
+      <category>비즈니스</category>
+      <description>기업사를 결정의 순간으로 다시 읽는 SY 비즈니스와, 같은 사례를 하루 3문제로 옮긴 결정퀴즈. 다섯 시리즈와 30문항 구성, 활용법을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>10초 쇼츠가 이기는 이유 — SY 10초 K-레이스 설계와 편성 전략</title>
+      <link>https://sam10310310310-dotcom.github.io/sy-studio/blog/sy-10seconds-shorts-strategy.html</link>
+      <guid isPermaLink="true">https://sam10310310310-dotcom.github.io/sy-studio/blog/sy-10seconds-shorts-strategy.html</guid>
+      <pubDate>Sun, 06 Dec 2026 09:00:00 +0900</pubDate>
+      <category>쇼츠 전략</category>
+      <description>10초 쇼츠는 짧은 영상이 아니라 다른 종류의 영상입니다. SY 10초의 K-레이스 포맷, 오방색 다섯 색, 제작 사양과 편성 전략을 정리했습니다.</description>
+    </item>
+  </channel>
+</rss>

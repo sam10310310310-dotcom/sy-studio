@@ -1,0 +1,1526 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>결정퀴즈 — 하루 3문제, 10일 30문항 비즈니스 결정 퀴즈 | SY STUDIO</title>
+<meta name="description" content="창업자의 결정부터 틀린 결정까지, 실제 기업 사례를 하루 3문제로 푸는 결정퀴즈. 10일 30문항, 해설·실제 결과·출처 포함, 전부 무료.">
+<link rel="canonical" href="https://sam10310310310-dotcom.github.io/sy-studio/quiz/">
+<meta name="robots" content="index,follow">
+<meta name="google-adsense-account" content="ca-pub-1526933786067611">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="SY STUDIO">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="결정퀴즈 — 하루 3문제, 10일 30문항">
+<meta property="og:description" content="실제 기업 사례를 하루 3문제로 푸는 결정퀴즈. 10일 30문항, 해설·실제 결과·출처 포함, 전부 무료.">
+<meta property="og:url" content="https://sam10310310310-dotcom.github.io/sy-studio/quiz/">
+<meta property="og:image" content="https://sam10310310310-dotcom.github.io/sy-studio/assets/ch02.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1526933786067611" crossorigin="anonymous"></script>
+<style>
+  :root{
+    --bg:#F2F4F6; --surface:#FFFFFF; --surface-2:#F7F8FA; --surface-3:#EEF1F4;
+    --ink:#191F28; --ink-2:#6B7684; --ink-3:#9AA4B2;
+    --line:#E5E8EB;
+    --blue:#3182F6; --blue-ink:#1B64DA; --blue-weak:#E8F3FF; --blue-line:#BFDBFF;
+    --good:#0FA958; --good-weak:#E5F8EE;
+    --bad:#F04452; --bad-weak:#FDECEE;
+    --radius:24px;
+    --shadow:0 1px 2px rgba(17,24,39,.03), 0 10px 30px rgba(17,24,39,.05);
+  }
+  @media (prefers-color-scheme: dark){
+    :root{
+      --bg:#101014; --surface:#1B1B21; --surface-2:#232329; --surface-3:#2A2A31;
+      --ink:#F2F4F6; --ink-2:#9AA4B2; --ink-3:#78818E;
+      --line:#2C2C35;
+      --blue:#4C93FF; --blue-ink:#8CB9FF; --blue-weak:#18294A; --blue-line:#2D4B7C;
+      --good:#2ED47A; --good-weak:#0E2A1D;
+      --bad:#FF6B75; --bad-weak:#331A1E;
+      --shadow:0 1px 2px rgba(0,0,0,.5), 0 14px 34px rgba(0,0,0,.4);
+    }
+  }
+  *{box-sizing:border-box; -webkit-tap-highlight-color:transparent;}
+  html,body{margin:0; padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  button{font-family:inherit; color:inherit;}
+  body{
+    background:var(--bg); color:var(--ink);
+    font-family:"Pretendard",-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+    font-size:16px; line-height:1.5; letter-spacing:-0.012em;
+    -webkit-font-smoothing:antialiased;
+    min-height:100vh; overflow-x:hidden;
+  }
+  .app{max-width:430px; margin:0 auto; min-height:100vh;}
+  .page{padding:0 20px calc(104px + env(safe-area-inset-bottom)); animation:fade .26s ease both;}
+  .page.no-tab{padding-bottom:calc(28px + env(safe-area-inset-bottom));}
+  @keyframes fade{from{opacity:0; transform:translateY(6px);} to{opacity:1; transform:none;}}
+
+  /* header */
+  .bar{
+    display:flex; align-items:center; gap:10px;
+    padding:calc(env(safe-area-inset-top) + 10px) 20px 8px;
+    min-height:54px;
+  }
+  .bar.tall{padding-top:calc(env(safe-area-inset-top) + 16px);}
+  .wordmark{display:flex; align-items:center; gap:7px; font-size:17px; font-weight:800; letter-spacing:-0.03em;}
+  .wordmark svg{color:var(--blue);}
+  .wordmark.sub{font-weight:700; font-size:16px; color:var(--ink);}
+  .streak{
+    margin-left:auto; display:inline-flex; align-items:center; gap:5px;
+    background:var(--surface); border-radius:999px; padding:6px 12px 6px 9px;
+    font-size:13px; font-weight:700; color:var(--ink-2);
+  }
+  .streak svg{color:var(--blue);}
+  .streak b{font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:17px; color:var(--ink); font-weight:700;}
+  .icon-btn{
+    width:40px; height:40px; border-radius:14px; border:0; background:transparent; color:var(--ink);
+    display:grid; place-items:center; padding:0; cursor:pointer;
+  }
+  .icon-btn:active{background:var(--surface-2);}
+
+  /* type */
+  .date{margin:14px 0 4px; font-size:14px; font-weight:600; color:var(--ink-2);}
+  h1{font-size:31px; line-height:1.26; font-weight:800; letter-spacing:-0.038em; margin:0 0 8px;}
+  .lede{margin:0 0 22px; color:var(--ink-2); font-size:15px; line-height:1.55; letter-spacing:-0.01em;}
+  .kicker{margin:0 0 8px; font-size:12px; font-weight:700; letter-spacing:.08em; color:var(--ink-3);}
+  .muted{color:var(--ink-2); font-size:13px; font-weight:500;}
+
+  /* cards */
+  .card{
+    background:var(--surface); border-radius:var(--radius); padding:22px;
+    box-shadow:var(--shadow); margin-bottom:14px;
+  }
+  .card.tight{padding:18px;}
+  .pill{
+    display:inline-block; padding:5px 10px; border-radius:999px;
+    background:var(--blue-weak); color:var(--blue-ink);
+    font-size:12px; font-weight:700; letter-spacing:-0.01em;
+  }
+  .pill.gray{background:var(--surface-3); color:var(--ink-2);}
+
+  /* hero */
+  .hero{position:relative; overflow:hidden;}
+  .hero::after{
+    content:""; position:absolute; right:-40px; top:-50px; width:190px; height:190px;
+    background:radial-gradient(circle,var(--blue-weak) 0%, transparent 68%); opacity:.9; pointer-events:none;
+  }
+  .hero-meta{display:flex; align-items:center; gap:8px; position:relative; z-index:1;}
+  .theme{font-size:27px; font-weight:800; letter-spacing:-0.035em; margin:14px 0 6px; line-height:1.3;}
+  .sub{margin:0 0 18px; color:var(--ink-2); font-size:14.5px; line-height:1.55;}
+  .coins{display:flex; gap:8px; margin-bottom:16px;}
+  .coin{
+    width:38px; height:38px; border-radius:50%;
+    border:1.6px solid var(--line); display:grid; place-items:center;
+    color:var(--ink-3); font-size:13px; font-weight:700;
+    font-family:"Barlow Condensed","Pretendard",sans-serif;
+  }
+  .coin.done{border-color:var(--blue); background:var(--blue); color:#fff;}
+  .coin.now{border-color:var(--blue); color:var(--blue); border-width:2px;}
+  .coin.x{border-color:var(--bad); background:var(--bad-weak); color:var(--bad);}
+  .cta{
+    width:100%; height:56px; border:0; border-radius:16px;
+    background:var(--blue); color:#fff; font-size:17px; font-weight:700;
+    font-family:inherit; letter-spacing:-0.02em; cursor:pointer;
+    transition:transform .08s ease, background .15s ease;
+  }
+  .cta:active{transform:scale(.985); background:var(--blue-ink);}
+  .cta.ghost{background:var(--surface-2); color:var(--ink);}
+  .cta.ghost:active{background:var(--surface-3);}
+  .cta.small{height:48px; font-size:15px;}
+  .actions{display:flex; flex-direction:column; gap:10px; margin-top:6px;}
+
+  /* question list on home */
+  .qlist{display:flex; flex-direction:column; gap:2px;}
+  .qrow{display:flex; gap:12px; align-items:flex-start; padding:12px 0; border-bottom:1px solid var(--line);}
+  .qrow:last-child{border-bottom:0; padding-bottom:0;}
+  .qrow:first-child{padding-top:0;}
+  .qnum{font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:15px; font-weight:700; color:var(--ink-3); width:22px; padding-top:2px;}
+  .qtitle{font-size:14.5px; font-weight:600; line-height:1.45; letter-spacing:-0.02em;}
+  .qrow .mark{margin-left:auto; font-size:13px; font-weight:700; color:var(--ink-3);}
+  .qrow .mark.ok{color:var(--blue);}
+  .qrow .mark.no{color:var(--bad);}
+
+  /* week strip */
+  .week{display:grid; grid-template-columns:repeat(7,1fr); gap:6px; text-align:center;}
+  .wd{font-size:11px; font-weight:600; color:var(--ink-3); margin-bottom:8px;}
+  .wcoin{
+    width:34px; height:34px; margin:0 auto; border-radius:50%;
+    border:1.5px solid var(--line); display:grid; place-items:center;
+    font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:13px; font-weight:700; color:var(--ink-3);
+  }
+  .wcoin.done{background:var(--blue); border-color:var(--blue); color:#fff;}
+  .wcoin.today{border-color:var(--blue); border-width:2px; color:var(--blue);}
+  .wcoin.today.done{color:#fff;}
+
+  /* link rows */
+  .linkcard{display:flex; align-items:center; gap:12px; width:100%; text-align:left; border:0; background:var(--surface); color:var(--ink); font-family:inherit; cursor:pointer;}
+  .linkcard .lc{display:block;}
+  .linkcard .lk{display:block; font-size:15px; font-weight:700; letter-spacing:-0.02em;}
+  .linkcard .ls{display:block; font-size:12.5px; color:var(--ink-2); margin-top:2px;}
+  .linkcard svg:last-child{margin-left:auto; color:var(--ink-3); flex:none;}
+
+  /* quiz */
+  .qprog{flex:1; height:6px; border-radius:999px; background:var(--surface-3); overflow:hidden;}
+  .qprog i{display:block; height:100%; background:var(--blue); border-radius:999px; transition:width .35s cubic-bezier(.2,.8,.2,1);}
+  .counter{font-size:13px; font-weight:700; color:var(--ink-2); min-width:34px; text-align:right;}
+  .sit{position:relative; overflow:hidden; background:var(--surface-2); box-shadow:none; border:1px solid var(--line);}
+  .sit-head{display:flex; align-items:center; gap:8px; margin-bottom:14px; position:relative; z-index:1;}
+  .sit-head .muted{margin-left:auto;}
+  .scenario{margin:0; font-size:16px; line-height:1.68; letter-spacing:-0.022em; position:relative; z-index:1;}
+  .turtle{position:absolute; right:10px; bottom:-8px; width:104px; height:104px; color:var(--ink); opacity:.055; pointer-events:none;}
+  .question{font-size:21px; line-height:1.45; font-weight:800; letter-spacing:-0.032em; margin:22px 2px 14px;}
+  .choices{display:flex; flex-direction:column; gap:10px;}
+  .choice{
+    display:flex; align-items:center; gap:12px; width:100%; text-align:left;
+    background:var(--surface); border:1.5px solid var(--line); border-radius:18px;
+    padding:17px 16px; font-family:inherit; font-size:15px; font-weight:600;
+    color:var(--ink); line-height:1.45; letter-spacing:-0.02em; cursor:pointer;
+    transition:transform .08s ease, border-color .15s ease, background .15s ease;
+  }
+  .choice:active{transform:scale(.99); border-color:var(--blue-line); background:var(--blue-weak);}
+  .choice .badge{
+    flex:none; width:26px; height:26px; border-radius:50%; background:var(--surface-2);
+    color:var(--ink-2); display:grid; place-items:center; font-size:12px; font-weight:700;
+    font-family:"Barlow Condensed","Pretendard",sans-serif;
+  }
+  .choice.on{border-color:var(--blue); background:var(--blue-weak);}
+  .choice.on .badge{background:var(--blue); color:#fff;}
+  .hint{margin:16px 2px 0; font-size:12.5px; color:var(--ink-3); line-height:1.5;}
+
+  /* reveal */
+  .verdict{display:flex; align-items:center; gap:16px; margin:22px 0 18px;}
+  .stamp{
+    flex:none; width:78px; height:78px; border-radius:50%;
+    border:2.5px solid var(--blue); color:var(--blue);
+    display:grid; place-items:center; position:relative;
+    font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:36px; font-weight:700;
+    animation:stamp .48s cubic-bezier(.2,.9,.2,1) both;
+  }
+  .stamp::after{content:""; position:absolute; inset:6px; border-radius:50%; border:1px dashed currentColor; opacity:.45;}
+  .stamp.no{border-color:var(--bad); color:var(--bad);}
+  @keyframes stamp{0%{transform:scale(1.55) rotate(-16deg); opacity:0;} 60%{transform:scale(.96) rotate(-3deg); opacity:1;} 100%{transform:scale(1) rotate(0); opacity:1;}}
+  .verdict .v-main{font-size:23px; font-weight:800; letter-spacing:-0.035em; line-height:1.3;}
+  .verdict .v-sub{margin-top:5px; font-size:13.5px; color:var(--ink-2); line-height:1.45;}
+  .verdict .v-score{margin-top:7px; font-size:13px; font-weight:700; color:var(--blue-ink);}
+  .answerbox{
+    background:var(--blue-weak); color:var(--blue-ink); border-radius:16px;
+    padding:14px 16px; font-size:14.5px; font-weight:700; line-height:1.5; letter-spacing:-0.02em;
+    margin-bottom:14px; word-break:keep-all;
+  }
+  .answerbox.no{background:var(--bad-weak); color:var(--bad);}
+  .reveal p{margin:0; font-size:15px; line-height:1.72; letter-spacing:-0.02em; word-break:keep-all;}
+  .principle{
+    border-left:3px solid var(--blue); padding:2px 0 2px 14px; margin:18px 0 6px;
+  }
+  .principle span{display:block; font-size:11.5px; font-weight:700; letter-spacing:.09em; color:var(--blue-ink); margin-bottom:5px;}
+  .principle p{margin:0; font-size:15.5px; font-weight:700; line-height:1.55; letter-spacing:-0.025em; word-break:keep-all;}
+  .src{margin:18px 2px 22px; font-size:11.5px; color:var(--ink-3); line-height:1.55;}
+
+  /* result */
+  .result{position:relative; overflow:hidden;}
+  .result-top{display:flex; align-items:flex-start; justify-content:space-between;}
+  .score{display:flex; align-items:baseline; gap:2px;}
+  .score b{font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:56px; font-weight:700; line-height:1; letter-spacing:-0.01em;}
+  .score span{font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:22px; color:var(--ink-3); font-weight:600;}
+  .recap{display:flex; flex-direction:column; gap:0; margin:4px 0 18px;}
+  .principle-list{list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:14px;}
+  .principle-list li{display:flex; gap:12px; align-items:flex-start;}
+  .principle-list .pn{
+    flex:none; font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:14px; font-weight:700;
+    color:var(--blue); padding-top:3px; width:20px;
+  }
+  .principle-list p{margin:0; font-size:15px; font-weight:600; line-height:1.6; letter-spacing:-0.022em; word-break:keep-all;}
+  .summaryline{margin:20px 0 0; padding-top:18px; border-top:1px solid var(--line); font-size:14px; line-height:1.65; color:var(--ink-2); word-break:keep-all;}
+
+  /* archive */
+  .filters{display:flex; gap:8px; overflow-x:auto; padding:2px 0 14px; margin:0 -20px; padding-left:20px; padding-right:20px; scrollbar-width:none;}
+  .filters::-webkit-scrollbar{display:none;}
+  .chip{
+    flex:none; border:0; background:var(--surface); color:var(--ink-2);
+    border-radius:999px; padding:9px 14px; font-family:inherit; font-size:13px; font-weight:700;
+    letter-spacing:-0.01em; cursor:pointer; box-shadow:0 1px 2px rgba(17,24,39,.03);
+  }
+  .chip.on{background:var(--ink); color:var(--bg);}
+  .daycard{
+    display:flex; align-items:center; gap:14px; width:100%; text-align:left;
+    background:var(--surface); border:0; border-radius:20px; padding:18px;
+    margin-bottom:10px; font-family:inherit; color:var(--ink); cursor:pointer;
+    box-shadow:var(--shadow);
+  }
+  .daycard:active{transform:scale(.995);}
+  .dnum{
+    flex:none; width:48px; height:48px; border-radius:15px; background:var(--surface-2);
+    display:flex; flex-direction:column; align-items:center; justify-content:center; gap:1px;
+    color:var(--ink-2); line-height:1;
+  }
+  .dnum i{font-style:normal; font-size:9px; font-weight:700; letter-spacing:.06em; opacity:.75;}
+  .dnum b{font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:17px; font-weight:700;}
+  .dnum.today{background:var(--blue); color:#fff;}
+  .dc-main{display:block; min-width:0; flex:1;}
+  .dc-theme{display:block; font-size:15.5px; font-weight:700; letter-spacing:-0.025em; margin:0 0 3px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .dc-sub{display:block; font-size:12.5px; color:var(--ink-2); margin:0; white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .dc-right{display:flex; align-items:center; gap:6px; color:var(--ink-3); flex:none;}
+  .dc-stat{font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:13px; font-weight:700; color:var(--ink-3);}
+  .dc-stat.full{color:var(--blue);}
+
+  /* record */
+  .statrow{display:flex; gap:10px; margin-bottom:14px;}
+  .statrow .card{flex:1; margin:0; padding:18px;}
+  .statrow .k{font-size:12.5px; color:var(--ink-2); font-weight:600; margin:0 0 6px;}
+  .statrow .v{font-size:22px; font-weight:800; letter-spacing:-0.03em; margin:0;}
+  .statrow .v small{font-size:14px; font-weight:700; color:var(--ink-3); margin-left:2px;}
+  .bigpct{display:flex; align-items:baseline; gap:2px; margin:2px 0 6px;}
+  .bigpct b{font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:64px; font-weight:700; line-height:1; letter-spacing:-0.01em;}
+  .bigpct span{font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:26px; font-weight:600; color:var(--ink-3);}
+  .bars{display:flex; flex-direction:column; gap:13px; margin-top:6px;}
+  .brow{display:flex; flex-direction:column; gap:6px;}
+  .brow .bt{display:flex; justify-content:space-between; font-size:13px; font-weight:600; color:var(--ink-2);}
+  .brow .bt b{color:var(--ink); font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:14px;}
+  .track{height:8px; border-radius:999px; background:var(--surface-3); overflow:hidden;}
+  .track i{display:block; height:100%; background:var(--blue); border-radius:999px;}
+  .gridrows{display:flex; flex-direction:column; gap:10px; margin-top:4px;}
+  .grow{display:flex; align-items:center; gap:10px;}
+  .grow .gd{font-family:"Barlow Condensed","Pretendard",sans-serif; font-size:13px; font-weight:700; color:var(--ink-3); width:26px;}
+  .grow .gt{flex:1; font-size:12.5px; color:var(--ink-2); white-space:nowrap; overflow:hidden; text-overflow:ellipsis;}
+  .dots{display:flex; gap:5px;}
+  .dot{width:16px; height:16px; border-radius:50%; border:1.5px solid var(--line); display:inline-block;}
+  .dot.ok{background:var(--blue); border-color:var(--blue);}
+  .dot.no{background:var(--bad-weak); border-color:var(--bad);}
+
+  /* tabbar */
+  .tabbar{
+    position:fixed; left:0; right:0; bottom:0; z-index:20;
+    background:rgba(255,255,255,.92); backdrop-filter:saturate(180%) blur(14px);
+    -webkit-backdrop-filter:saturate(180%) blur(14px);
+    border-top:1px solid var(--line);
+    padding-bottom:env(safe-area-inset-bottom);
+  }
+  @media (prefers-color-scheme: dark){ .tabbar{background:rgba(27,27,33,.92);} }
+  .tabbar .inner{max-width:430px; margin:0 auto; display:flex;}
+  .tab{
+    flex:1; border:0; background:transparent; padding:9px 0 7px; font-family:inherit;
+    color:var(--ink-3); font-size:11px; font-weight:700; letter-spacing:-0.01em;
+    display:flex; flex-direction:column; align-items:center; gap:3px; cursor:pointer;
+  }
+  .tab.on{color:var(--blue);}
+  .tab svg{width:22px; height:22px;}
+
+  /* misc */
+  .foot{text-align:center; font-size:11.5px; color:var(--ink-3); margin:22px 0 4px; letter-spacing:.02em;}
+  .promptlink{display:block; text-align:center; margin:18px 0 0; font-size:12.5px; color:var(--ink-2); text-decoration:underline; text-underline-offset:3px;}
+  .empty{padding:26px 4px; text-align:center; color:var(--ink-2); font-size:14px; line-height:1.6;}
+  .notecard{background:var(--surface-2); border-radius:16px; padding:14px 16px; font-size:12.5px; color:var(--ink-2); line-height:1.6;}
+
+  /* share sheet */
+  .sheet{position:fixed; inset:0; z-index:60; display:none; align-items:center; justify-content:center; padding:24px; background:rgba(0,0,0,.62);}
+  .sheet.on{display:flex;}
+  .sheet-box{width:100%; max-width:360px; display:flex; flex-direction:column; align-items:center; gap:12px;}
+  .sheet-box img{width:100%; border-radius:16px; box-shadow:0 18px 50px rgba(0,0,0,.35);}
+  .sheet-box p{margin:2px 0 0; color:#fff; font-size:12.5px; text-align:center; opacity:.85;}
+  .sheet-box button{width:100%; height:48px; border:0; border-radius:14px; background:rgba(255,255,255,.16); color:#fff; font-family:inherit; font-size:15px; font-weight:700; cursor:pointer;}
+</style>
+</head>
+<body>
+<div class="app" id="app"></div>
+<div class="sheet" id="sheet"><div class="sheet-box">
+  <img id="sheetimg" alt="결과 카드">
+  <p>길게 눌러 저장하거나, 공유 시트에서 저장할 수 있습니다.</p>
+  <button id="sheetclose" type="button">닫기</button>
+</div></div>
+<canvas id="sharecanvas" width="1080" height="1350" style="display:none"></canvas>
+<script>
+"use strict";
+
+/* ───────────── data ───────────── */
+var DAYS = [
+  {
+    "id": 1,
+    "date": "2026-12-06",
+    "series": "창업자의 결정",
+    "theme": "500원짜리 배",
+    "sub": "조선소도 실적도 없던 사람이 배 두 척을 판 날",
+    "place": "런던 · 스위스",
+    "qs": [
+      {
+        "id": "d1q1",
+        "title": "가방 속의 것",
+        "year": "1971",
+        "place": "런던",
+        "scenario": "1971년 런던. 조선소도, 배를 만든 실적도 없습니다. 세계적인 조선 컨설턴트 롱바텀 회장은 기술 협조를 검토하겠다며 물었습니다. ‘배를 지어 본 적이 있느냐.’",
+        "question": "당신이라면 무엇을 내밀겠습니까?",
+        "choices": ["배를 만든 실적을 정리한 서류", "500원짜리 지폐 한 장", "정부의 지원 약속 문서"],
+        "answer": 1,
+        "outcome": "정주영은 1966년 발행 500원권을 꺼냈습니다. 뒷면에는 거북선이 있었습니다. ‘우리는 1500년대에 철갑선을 만들어 일본을 혼낸 민족입니다. 산업화가 늦어 능력이 녹슬었을 뿐입니다.’ 롱바텀은 기술 협조를 받아들였고, 그 추천서가 영국 은행의 문을 열었습니다.",
+        "explain": "상대가 요구한 것은 실적이었지만, 실적은 없었습니다. 정주영이 내놓은 것은 숫자가 아니라 상대가 이미 믿고 있는 상징이었습니다. 증명할 수 없을 때는 상대의 언어로 증명합니다.",
+        "source": "SY 비즈니스 「결정의 순간」 EP.01 / 한국은행 화폐 자료",
+        "principle": "스펙이 없으면, 상대가 이미 믿는 상징을 빌려라."
+      },
+      {
+        "id": "d1q2",
+        "title": "스위스의 조건",
+        "year": "1971",
+        "place": "스위스",
+        "scenario": "같은 해 10월, 스위스. 그리스 해운 재벌 리바노스는 배 두 척을 사겠다고 했습니다. 조건은 이러했습니다. 국제 선가보다 약 16% 싼 가격, 기일을 못 지키면 원리금 전액 배상, 하자가 있으면 인수 거부.",
+        "question": "당신이라면 이 계약을 받겠습니까?",
+        "choices": ["받는다 — 조건이 불리해도 첫 고객이 필요하다", "거절한다 — 손실이 확정된 계약이다", "가격 조건만 빼고 다시 협상한다"],
+        "answer": 0,
+        "outcome": "정주영은 세 조건을 모두 받아들였습니다. 조선소가 없던 회사가 초대형 유조선 두 척을 수주했습니다. 선주가 넣은 계약금이 은행의 문을 열었고, 1972년 3월 울산 미포만 백사장에서 기공식이 열렸습니다.",
+        "explain": "16%는 할인이 아니라 이자였습니다. 돈을 빌릴 수 없으니 미래의 이익으로 오늘의 신용을 산 것입니다. 불리한 조건을 먼저 지는 쪽이 신뢰를 얻고, 신뢰가 자금을 엽니다.",
+        "source": "매일경제 2024-09-03 / 울산역사문화대전",
+        "principle": "리스크를 먼저 지불하면, 신용이 먼저 도착한다."
+      },
+      {
+        "id": "d1q3",
+        "title": "진짜 결정은 1년 전이었다",
+        "year": "1970",
+        "place": "서울",
+        "scenario": "이 이야기는 1971년 런던의 지폐로 기억됩니다. 그러나 정주영이 배를 팔 수 있었던 이유는 그보다 먼저 만들어져 있었습니다.",
+        "question": "이야기의 진짜 결정은 언제였을까요?",
+        "choices": ["1971년 9월, 런던에서 지폐를 꺼낸 날", "1974년 6월, 첫 배를 진수한 날", "1970년 3월, 조선사업부를 만든 날"],
+        "answer": 2,
+        "outcome": "1970년 3월, 현대건설은 조선사업부를 만들었습니다. 배를 만들어 달라는 사람은 아직 없었습니다. 시장이 확인되기 전에 조직을 만든 결정이, 1년 뒤 런던에서 지폐를 꺼낼 수 있게 했습니다.",
+        "explain": "사람들은 극적인 장면을 결정으로 기억합니다. 그러나 결정은 조용한 회의실에서 먼저 내려집니다. 장면은 결정의 결과일 뿐입니다.",
+        "source": "울산역사문화대전 / 현대중공업 사사 인용 보도",
+        "principle": "결정은 장면이 아니라, 장면 1년 전에 내려진다."
+      }
+    ],
+    "principles": [
+      "만들기 전에 팔아라. 수요를 확인한 뒤 생산하라.",
+      "상대의 언어로 증명하라. 실적이 없으면 상징을 빌려라.",
+      "리스크를 먼저 지불하라. 할인은 비용, 보증은 신뢰의 가격이다."
+    ],
+    "summary": "1970년 3월의 조용한 결정이 1971년 런던의 지폐를 만들었습니다. 오늘의 세 원칙은 하나로 모입니다 — 팔고, 증명하고, 먼저 지불하라."
+  },
+  {
+    "id": 2,
+    "date": "2026-12-07",
+    "series": "제국의 결정",
+    "theme": "불타는 플랫폼",
+    "sub": "세계 1위 휴대폰 회사의 마지막 3년",
+    "place": "에스포 · 헬싱키",
+    "qs": [
+      {
+        "id": "d2q1",
+        "title": "메모 한 장",
+        "year": "2011",
+        "place": "에스포",
+        "scenario": "2011년 2월. 세계 휴대폰 1위 노키아의 새 CEO 스티븐 엘롭이 사내 메모를 씁니다. 아이폰이 시장을 바꿨고, 안드로이드가 물량을 가져갔습니다. 그는 회사의 상황을 한 문장으로 비유했습니다.",
+        "question": "그 비유는 무엇이었을까요?",
+        "choices": ["‘우리는 빙산에 부딪힌 배 위에 있다’", "‘우리는 불타는 플랫폼 위에 서 있다’", "‘우리는 모래 위에 성을 쌓았다’"],
+        "answer": 1,
+        "outcome": "‘우리는 불타는 플랫폼 위에 서 있다.’ 메모는 유출됐고, 사흘 뒤 노키아는 마이크로소프트와의 협력을 발표했습니다. 자체 플랫폼 심비안은 사실상 포기됐습니다.",
+        "explain": "문제를 정확히 이름 붙이는 것은 결정의 절반입니다. 그러나 이름을 붙였다고 불이 꺼지지는 않습니다. 노키아는 진단이 옳았지만, 남은 시간이 없었습니다.",
+        "source": "노키아 내부 메모(2011-02 유출) / 언론 보도 다수",
+        "principle": "위기를 정확히 부르는 것과, 위기에서 나오는 것은 다르다."
+      },
+      {
+        "id": "d2q2",
+        "title": "1위였는데 무엇을 골랐나",
+        "year": "2011",
+        "place": "런던",
+        "scenario": "2011년 2월 11일. 노키아는 플랫폼을 바꾸기로 합니다. 선택지는 셋이었습니다. 자체 심비안을 계속 고치거나, 이미 급성장 중인 안드로이드를 채택하거나, 마이크로소프트의 윈도폰으로 가는 것.",
+        "question": "노키아는 무엇을 선택했을까요?",
+        "choices": ["심비안을 계속 개선한다", "안드로이드를 채택한다", "윈도폰으로 전환한다"],
+        "answer": 2,
+        "outcome": "노키아는 윈도폰 전환을 택했습니다. 루미아 시리즈는 좋은 평가를 받았지만, 앱 생태계가 이미 정해진 시장에서 점유율을 되찾지 못했습니다.",
+        "explain": "제품이 나쁘지 않아도 생태계가 늦으면 지는 싸움이 있습니다. 2011년의 경쟁은 휴대폰이 아니라, 앱이 모이는 플랫폼의 경쟁이었습니다.",
+        "source": "노키아-마이크로소프트 공동 발표(2011-02-11) / 언론 보도",
+        "principle": "제품의 경쟁이 끝난 뒤에는, 플랫폼의 경쟁이 시작된다."
+      },
+      {
+        "id": "d2q3",
+        "title": "제국의 마지막 계산",
+        "year": "2013",
+        "place": "헬싱키",
+        "scenario": "2013년. 노키아의 휴대폰 사업은 더 이상 스스로를 지탱하지 못했습니다. 이사회는 사업의 처분을 결정합니다.",
+        "question": "그 결정은 무엇이었을까요?",
+        "choices": ["마이크로소프트에 매각한다", "구글에 매각한다", "사업을 분할해 독립시킨다"],
+        "answer": 0,
+        "outcome": "2013년 9월, 노키아는 휴대폰과 서비스 사업을 마이크로소프트에 약 54억 유로에 매각하기로 했습니다. 2014년 거래가 끝나며, 휴대폰 회사로서의 노키아는 막을 내렸습니다.",
+        "explain": "노키아의 남은 사업(네트워크 장비)은 살아남아 오늘의 노키아가 되었습니다. 제국이 끝날 때 남는 것은 무엇을 팔았는가가 아니라, 무엇을 남겼는가입니다.",
+        "source": "노키아-마이크로소프트 매각 발표(2013-09-03) / 언론 보도",
+        "principle": "1위는 안전이 아니라, 가장 비싼 자리다."
+      }
+    ],
+    "principles": [
+      "위기를 정확히 부르는 것만으로는 부족하다. 남은 시간을 먼저 계산하라.",
+      "제품의 경쟁 다음에는 플랫폼의 경쟁이 온다.",
+      "1위는 안전이 아니라, 가장 비싼 자리다."
+    ],
+    "summary": "노키아는 진단도 제품도 나쁘지 않았습니다. 늦었습니다. 오늘의 원칙은 정확함이 아니라 속도에 관한 것입니다."
+  },
+  {
+    "id": 3,
+    "date": "2026-12-08",
+    "series": "창업자의 결정",
+    "theme": "커피 한 잔의 발견",
+    "sub": "공간을 본 사람이, 커피 회사를 샀다",
+    "place": "밀라노 · 시애틀",
+    "qs": [
+      {
+        "id": "d3q1",
+        "title": "밀라노의 골목",
+        "year": "1983",
+        "place": "밀라노",
+        "scenario": "1983년 봄, 스타벅스의 마케팅 책임자 하워드 슐츠는 밀라노의 가구 박람회에 갔다가, 길에서 에스프레소 바를 발견합니다. 그는 그날 하루 종일 밀라노의 커피바를 걸어 다녔습니다.",
+        "question": "그가 그곳에서 본 것은 무엇이었을까요?",
+        "choices": ["커피 원두를 고르는 농장의 풍경", "사람들이 서서 마시고, 바리스타가 이름을 부르는 공간", "커피를 자판기로 파는 무인 매장"],
+        "answer": 1,
+        "outcome": "밀라노에는 그 도시에만 1,500개의 커피바가 있었습니다. 사람들은 서서 마셨고, 바리스타는 단골의 이름을 불렀습니다. 슐츠는 그것을 ‘위대한 연극’이라고 적었습니다. 커피가 아니라 공간이었습니다.",
+        "explain": "그가 본 것은 제품이 아니라 습관이었습니다. 시장조사로는 나오지 않는 것을, 현장에 서서 발견했습니다.",
+        "source": "Starbucks About — Il Giornale / 하워드 슐츠 자서전",
+        "principle": "새로운 시장은 데이터가 아니라, 현장에 있다."
+      },
+      {
+        "id": "d3q2",
+        "title": "거절당한 사람의 다음 수",
+        "year": "1985",
+        "place": "시애틀",
+        "scenario": "스타벅스로 돌아온 슐츠는 매장에서 에스프레소를 팔자고 제안했고, 창업자들은 거절했습니다. ‘우리는 커피 원두를 파는 회사다.’ 슐츠는 1985년 회사를 떠납니다.",
+        "question": "그는 무엇을 했을까요?",
+        "choices": ["포기하고 다른 회사로 옮겼다", "스타벅스 지분을 사서 이사회를 바꿨다", "자기 회사를 세워 에스프레소 바를 열었다"],
+        "answer": 2,
+        "outcome": "슐츠는 ‘일 조르날레(Il Giornale)’를 세웠습니다. 스타벅스가 첫 투자자(15만 달러)가 되었고, 원두도 스타벅스 것을 썼습니다. 1987년까지 매장 3개, 연매출 150만 달러 규모가 됩니다.",
+        "explain": "거절은 끝이 아니라, 다른 그릇을 만들라는 신호였습니다. 그는 회사를 미워하지 않고, 회사의 원두와 이름을 빌려 자기 실험을 했습니다.",
+        "source": "Starbucks About — Il Giornale / McGraw-Hill 스타벅스 사례",
+        "principle": "거절은 사형선고가 아니라, 그릇을 바꾸라는 신호다."
+      },
+      {
+        "id": "d3q3",
+        "title": "이름의 값",
+        "year": "1987",
+        "place": "시애틀",
+        "scenario": "1987년 3월, 스타벅스 창업자들이 회사를 팔기로 합니다. 매장 6개, 로스팅 공장, 그리고 ‘스타벅스’라는 이름까지. 슐츠는 인수 자금을 모읍니다.",
+        "question": "그가 지불한 금액은 얼마였을까요?",
+        "choices": ["380만 달러", "3,800만 달러", "3억 8,000만 달러"],
+        "answer": 0,
+        "outcome": "1987년 8월, 380만 달러로 인수했습니다. 슐츠는 34세에 스타벅스의 CEO가 되었습니다. 오늘 스타벅스는 전 세계에 3만 개가 넘는 매장을 두고 있습니다.",
+        "explain": "그가 산 것은 매장 6개가 아니라, 이름과 로스팅 능력이었습니다. 380만 달러의 상당 부분은 이미 신뢰받는 이름의 값이었습니다.",
+        "source": "Starbucks About — Il Giornale (인수 금액 380만 달러)",
+        "principle": "살 때는 자산이 아니라, 이미 쌓인 신뢰를 산다."
+      }
+    ],
+    "principles": [
+      "새로운 시장은 데이터가 아니라 현장에 있다.",
+      "거절당하면 그릇을 바꿔 다시 시작하라.",
+      "이름과 신뢰가 가장 비싼 자산이다."
+    ],
+    "summary": "밀라노에서 본 공간 하나가 30년 뒤 3만 개의 매장이 되었습니다. 발견은 우연이었지만, 인수는 계산이었습니다."
+  },
+  {
+    "id": 4,
+    "date": "2026-12-09",
+    "series": "제국의 결정",
+    "theme": "5,000만 달러의 거절",
+    "sub": "제국이 거절한 미래",
+    "place": "댈러스 · 로스가토스",
+    "qs": [
+      {
+        "id": "d4q1",
+        "title": "댈러스 27층",
+        "year": "2000",
+        "place": "댈러스",
+        "scenario": "2000년 초, 넷플릭스는 직원 100명, 구독자 30만 명의 회사였습니다. 그해 손실은 5,700만 달러였습니다. 두 창업자는 블록버스터 본사 27층으로 갔습니다. 블록버스터는 매장 9,000개, 매출 60억 달러의 회사였습니다.",
+        "question": "넷플릭스가 블록버스터에 제안한 것은 무엇이었을까요?",
+        "choices": ["회사를 5,000만 달러에 사 달라", "블록버스터의 온라인 사업을 인수하겠다", "공동 브랜드 매장을 열자"],
+        "answer": 0,
+        "outcome": "그들은 회사를 5,000만 달러에 사 달라고 했습니다. 블록버스터는 거절했습니다. CEO는 ‘닷컴 거품은 과장됐다’고 했고, 다른 임원은 ‘온라인 사업 모델은 지속 가능하지 않다’고 했습니다.",
+        "explain": "당시 비교는 합리적으로 보였습니다. 매출 60억 달러 대 5,000만 달러. 그러나 블록버스터는 매장을 보고 있었고, 넷플릭스는 습관을 보고 있었습니다.",
+        "source": "리드 헤이스팅스·에린 마이어 『No Rules Rules』(2019)",
+        "principle": "큰 회사의 거절은, 시장의 거절이 아니다."
+      },
+      {
+        "id": "d4q2",
+        "title": "9,000개 매장의 착각",
+        "year": "2010",
+        "place": "댈러스",
+        "scenario": "블록버스터는 거절 이후에도 매장을 늘렸습니다. 넷플릭스는 우편 DVD에서 스트리밍으로 옮겨갔습니다. 그리고 10년이 지났습니다.",
+        "question": "블록버스터는 2010년에 어떻게 되었을까요?",
+        "choices": ["온라인 사업으로 성공적으로 전환했다", "파산을 신청했다", "넷플릭스를 결국 인수했다"],
+        "answer": 1,
+        "outcome": "2010년 블록버스터는 파산을 신청했습니다. 2019년에는 미국 오리건주 벤드에 마지막 매장 하나만 남았습니다. 같은 기간 넷플릭스는 스트리밍의 표준이 되었습니다.",
+        "explain": "블록버스터가 놓친 것은 기술이 아니라 고객의 습관이었습니다. 매장에 가는 일이 사라지는데 매장을 늘리는 결정은, 그 자체로 미래에 대한 답이었습니다.",
+        "source": "블록버스터 파산(2010) / 언론 보도 다수",
+        "principle": "자산이 아니라, 고객의 습관을 보라."
+      },
+      {
+        "id": "d4q3",
+        "title": "넷플릭스의 실수",
+        "year": "2011",
+        "place": "로스가토스",
+        "scenario": "2011년, 넷플릭스는 스스로 큰 실수를 합니다. DVD 우편 서비스를 ‘Qwikster’라는 별도 회사로 분리하고, 요금을 한 번에 크게 올렸습니다. 구독자는 두 개의 서비스에 두 번 결제해야 했습니다.",
+        "question": "결과는 어땠을까요?",
+        "choices": ["요금 인상이 그대로 정착했다", "Qwikster가 새로운 성장 사업이 되었다", "구독자 80만 명이 떠나고, 3주 만에 철회했다"],
+        "answer": 2,
+        "outcome": "구독자 약 80만 명이 이탈하고 주가가 급락했습니다. CEO는 공개 사과했고, Qwikster 계획은 3주 만에 철회됐습니다. 넷플릭스는 이듬해 오리지널 제작(『하우스 오브 카드』)으로 반등했습니다.",
+        "explain": "제국의 실수는 판단 착오보다 속도에서 옵니다. 옳은 전략도 고객이 이해할 수 있는 순서로 내놓지 않으면 거절당합니다.",
+        "source": "넷플릭스 Qwikster 철회(2011-10) / 언론 보도",
+        "principle": "옳은 전략도 순서를 틀리면 실수가 된다."
+      }
+    ],
+    "principles": [
+      "큰 회사의 거절은 시장의 거절이 아니다.",
+      "자산이 아니라 고객의 습관을 본다.",
+      "전략의 순서가 전략의 내용이다."
+    ],
+    "summary": "5,000만 달러를 거절한 회사는 10년 뒤 파산했고, 거절당한 회사는 그 제안을 10년 만에 잊었습니다."
+  },
+  {
+    "id": 5,
+    "date": "2026-12-10",
+    "series": "창업자의 결정",
+    "theme": "6개월의 격차",
+    "sub": "27년 늦은 출발이 10년 만에 1위가 된 이유",
+    "place": "기흥 · 도쿄",
+    "qs": [
+      {
+        "id": "d5q1",
+        "title": "파산 직전의 회사",
+        "year": "1974",
+        "place": "기흥",
+        "scenario": "1974년, 삼성전자는 석유 파동으로 어려움을 겪고 있었습니다. 그해 12월, 이건희는 공장 설립 과정에서 자금이 바닥난 반도체 회사를 인수하자고 합니다. 내부의 반대가 만만치 않았습니다.",
+        "question": "삼성이 인수한 회사는?",
+        "choices": ["한국반도체 — 반도체 사업의 첫발", "금성반도체 — 가전 부품 확보", "인텔의 한국 공장 — 기술 이전"],
+        "answer": 0,
+        "outcome": "1974년 12월, 삼성전자는 한국반도체를 인수했습니다. 미국과 일본보다 27년 늦은 출발이었습니다. 이후 10년 가까이 뚜렷한 성과를 내지 못해 ‘그룹의 미운 오리’로 불렸습니다.",
+        "explain": "첫 결정은 성공이 아니라 판 위에 서는 일이었습니다. 10년의 부진을 견딜 수 있었던 것은 그 결정이 사업부 하나가 아니라 회사의 미래에 대한 판단이었기 때문입니다.",
+        "source": "삼성전자 반도체 뉴스룸 「삼성 반도체사업 40년」",
+        "principle": "첫 결정의 값은, 10년 뒤에 청구된다."
+      },
+      {
+        "id": "d5q2",
+        "title": "도쿄의 전화 한 통",
+        "year": "1983",
+        "place": "도쿄",
+        "scenario": "1983년 2월 8일, 도쿄에 있던 이병철 회장이 중앙일보 홍진기 회장에게 전화를 겁니다. 업계는 ‘TV도 제대로 못 만드는 회사가 무슨 반도체냐’고 비웃었고, 일본에서는 ‘한국이 반도체를 할 수 없는 5가지 이유’라는 칼럼까지 나왔습니다.",
+        "question": "그가 전화로 알린 결정은 무엇이었을까요?",
+        "choices": ["일본 기업에 기술을 사러 간다", "반도체 사업 진출을 공식 선언한다", "반도체 사업에서 철수한다"],
+        "answer": 1,
+        "outcome": "‘누가 뭐라고 해도 삼성은 반도체 사업을 해야겠다. 이 사실을 알려달라.’ 이른바 ‘도쿄 선언’입니다. 같은 해 3월, 삼성은 반도체 사업 진출을 공식 발표했습니다.",
+        "explain": "이병철은 훗날 ‘잘못하면 삼성그룹 절반이 날아갈지도 모른다고 생각했다’고 회고했습니다. 큰 결정은 확신이 아니라, 손실을 감당할 수 있는 사람의 몫입니다.",
+        "source": "연합뉴스 2023-02-07 / 전자신문 2023-02-07",
+        "principle": "상식이 반대할 때, 결정은 최고경영자의 몫이 된다."
+      },
+      {
+        "id": "d5q3",
+        "title": "늦게 시작한 사람의 방법",
+        "year": "1983",
+        "place": "기흥",
+        "scenario": "선언 직후 삼성은 64K D램 개발에 착수합니다. 반도체 공장을 짓는 데는 보통 18개월 이상 걸린다고 알려져 있었습니다. 삼성은 설계와 시공을 동시에 진행했습니다.",
+        "question": "64K D램 개발과 기흥공장 완공까지 걸린 시간은?",
+        "choices": ["2년", "6년", "6개월"],
+        "answer": 2,
+        "outcome": "1983년 12월 1일, 국내 최초로 64K D램 개발에 성공했습니다. 미국과 일본에 10년 이상 뒤졌던 기술 격차를 4년 수준으로 줄인 순간이었습니다. 1993년 삼성은 메모리 반도체 세계 1위에 올랐습니다.",
+        "explain": "늦게 시작한 사람이 이기는 방법은 하나입니다. 남들이 순서대로 하는 일을 동시에 하는 것. 이때 속도는 전략이었습니다.",
+        "source": "삼성전자 반도체 뉴스룸 / 연합뉴스",
+        "principle": "늦게 시작했다면, 순서를 겹쳐라."
+      }
+    ],
+    "principles": [
+      "첫 결정의 값은 10년 뒤에 청구된다.",
+      "상식이 반대할 때 결정은 최고경영자의 몫이 된다.",
+      "늦었다면 순서를 겹쳐 속도를 만든다."
+    ],
+    "summary": "27년 늦은 출발은 6개월의 실행으로 4년 격차가 되었고, 10년 뒤 세계 1위가 되었습니다."
+  },
+  {
+    "id": 6,
+    "date": "2026-12-11",
+    "series": "협상의 결정",
+    "theme": "비독점의 힘",
+    "sub": "계약서 한 줄이 산업의 표준을 바꿨다",
+    "place": "아먼크 · 쿠퍼티노",
+    "qs": [
+      {
+        "id": "d6q1",
+        "title": "계약서의 한 줄",
+        "year": "1980",
+        "place": "아먼크",
+        "scenario": "1980년, IBM이 개인용 컴퓨터를 만들기로 합니다. 그러나 운영체제를 만들 시간이 없었습니다. 마이크로소프트는 다른 회사의 운영체제를 사서 IBM에 제공하기로 합니다. 협상 테이블에서 IBM은 운영체제의 권리를 독점으로 달라고 했습니다.",
+        "question": "마이크로소프트가 지킨 것은 무엇이었을까요?",
+        "choices": ["계약금을 최대한 높이는 것", "IBM의 하드웨어 사업에 참여하는 것", "다른 회사에도 팔 수 있는 비독점 조건"],
+        "answer": 2,
+        "outcome": "마이크로소프트는 비독점 조건을 지켰습니다. IBM PC가 성공하자 호환 PC를 만드는 회사들이 모두 MS-DOS를 사야 했습니다. 운영체제가 산업의 표준이 되었습니다.",
+        "explain": "협상에서 가장 비싼 것은 돈이 아니라 다음 계약의 자유입니다. 오늘의 계약금을 조금 덜 받고, 내일의 시장을 남겨둔 선택이었습니다.",
+        "source": "IBM PC 개발사(1981) / MS-DOS 라이선스 관련 보도",
+        "principle": "계약에서 지켜야 할 것은 금액이 아니라, 다음 계약의 자유다."
+      },
+      {
+        "id": "d6q2",
+        "title": "감독료를 바꾼 감독",
+        "year": "1977",
+        "place": "로스앤젤레스",
+        "scenario": "1977년, 신인 감독 조지 루카스는 『스타워즈』를 만들며 20세기폭스와 계약합니다. 스튜디오는 영화의 상품화(장난감·티셔츠 등) 권리를 별로 가치 없다고 봤습니다. 루카스는 감독료를 낮추는 대신 그 권리를 달라고 했습니다.",
+        "question": "그가 받은 것은 무엇이었을까요?",
+        "choices": ["상품화(머천다이징) 권리", "속편 제작권", "극장 수익의 절반"],
+        "answer": 0,
+        "outcome": "루카스는 상품화 권리를 가져갔습니다. 영화가 흥행하자 장난감과 게임, 의류 시장이 열렸고, 이 권리는 영화 수익을 넘어서는 사업이 되었습니다. 그 수익은 훗날 ILM과 픽사를 낳는 기반이 되었습니다.",
+        "explain": "상대가 가치 없다고 여기는 것을 가져오는 것이 협상의 고전입니다. 가격표가 붙지 않은 자산이 가장 싸게 살 수 있는 자산입니다.",
+        "source": "『스타워즈』 제작 계약 관련 보도 / 루카스필름 사사",
+        "principle": "상대가 싸게 보는 것을 사라. 가격표가 붙기 전에."
+      },
+      {
+        "id": "d6q3",
+        "title": "1997년의 악수",
+        "year": "1997",
+        "place": "쿠퍼티노",
+        "scenario": "1997년, 애플은 파산 직전이었습니다. 복귀한 스티브 잡스에게는 자금도 시간도 없었습니다. 그는 특허 소송을 걸고 있던 마이크로소프트와 협상 테이블에 앉습니다.",
+        "question": "잡스가 얻어낸 것은 무엇이었을까요?",
+        "choices": ["윈도폰의 독점 공급권", "1억 5,000만 달러 투자와 특허 소송 종결", "애플 매장의 마이크로소프트 인수"],
+        "answer": 1,
+        "outcome": "마이크로소프트는 애플에 1억 5,000만 달러를 투자하고, 특허 소송을 끝내고, 맥용 오피스를 계속 만들기로 했습니다. 발표는 야유를 받았지만, 애플은 그 시간으로 회사를 다시 세웠습니다.",
+        "explain": "약한 쪽의 협상력은 내가 가진 것이 아니라, 상대가 나를 필요로 하는 이유에서 나옵니다. 마이크로소프트는 애플이 사라지면 독점의 표적이 커진다는 것을 알고 있었습니다.",
+        "source": "1997 애플-마이크로소프트 협력 발표 / 언론 보도 다수",
+        "principle": "약할 때는, 상대가 나를 필요로 하는 이유를 찾아라."
+      }
+    ],
+    "principles": [
+      "금액보다 다음 계약의 자유를 지켜라.",
+      "아직 가격표가 없는 자산을 사라.",
+      "약점은 상대의 필요에서 뒤집힌다."
+    ],
+    "summary": "세 협상의 공통점은 하나입니다. 상대가 지금 중요하게 여기지 않는 것을 정확히 골랐습니다."
+  },
+  {
+    "id": 7,
+    "date": "2026-12-12",
+    "series": "돈의 결정",
+    "theme": "5달러의 결정",
+    "sub": "임금과 가격이 시장을 만든 날",
+    "place": "디트로이트 · 커클랜드 · 시애틀",
+    "qs": [
+      {
+        "id": "d7q1",
+        "title": "두 배의 임금",
+        "year": "1914",
+        "place": "디트로이트",
+        "scenario": "1914년, 포드의 하루 임금은 약 2.3달러였습니다. 이직률이 높아 교육비가 계속 나갔고, 결근이 잦았습니다. 헨리 포드는 임금을 두 배로 올리는 결정을 합니다.",
+        "question": "그가 정한 하루 임금은 얼마였을까요?",
+        "choices": ["3달러", "5달러", "10달러"],
+        "answer": 1,
+        "outcome": "1914년 1월, 포드는 하루 5달러를 발표했습니다. 지원자가 몰렸고 이직률이 급감했습니다. 임금을 올린 해에 T형 포드의 생산과 이익이 함께 늘었습니다.",
+        "explain": "임금은 비용이 아니라 생산성의 입력값입니다. 직원이 자기 회사의 제품을 살 수 있는 사람이 되는 것이, 가장 빠른 시장 확대였습니다.",
+        "source": "포드 자동차사 / 1914년 5달러 일당 보도 다수",
+        "principle": "임금은 비용이 아니라, 시장을 만드는 투자다."
+      },
+      {
+        "id": "d7q2",
+        "title": "스스로에게 건 규칙",
+        "year": "1983",
+        "place": "커클랜드",
+        "scenario": "코스트코의 이익은 상품 마진이 아니라 회원비에서 나옵니다. 이를 지키기 위해 회사는 스스로에게 규칙을 하나 겁니다. 어떤 상품도 정해진 비율 이상으로 이익을 붙이지 않는다는 규칙입니다.",
+        "question": "코스트코가 정한 마진 상한은?",
+        "choices": ["14% (자체 브랜드는 15%)", "30%", "50%"],
+        "answer": 0,
+        "outcome": "코스트코는 브랜드 상품의 마크업을 14%, 자체 브랜드 커클랜드 시그니처는 15%로 제한합니다. 평균 마크업은 그보다 낮은 11% 수준입니다. 이 규칙이 ‘여기서 사면 싸다’는 신뢰를 만듭니다.",
+        "explain": "가격을 낮추는 것은 마케팅이 아니라 구조 설계입니다. 상한을 정하면 조직 전체가 그 안에서 이익을 만드는 방법을 찾습니다.",
+        "source": "코스트코 고객센터 공지 / 코스트코 가격 정책 보도",
+        "principle": "가격은 광고가 아니라, 구조로 약속한다."
+      },
+      {
+        "id": "d7q3",
+        "title": "배송비를 구독으로",
+        "year": "2005",
+        "place": "시애틀",
+        "scenario": "2005년, 아마존은 연회비를 내면 배송비를 받지 않는 서비스를 시작합니다. 계산해 보면 회사가 손해입니다. 무거운 상품을 자주 사는 고객일수록 손해가 커집니다.",
+        "question": "아마존 프라임의 첫 연회비는 얼마였을까요?",
+        "choices": ["49달러", "99달러", "79달러"],
+        "answer": 2,
+        "outcome": "2005년 프라임은 연 79달러로 시작했습니다. 손해를 감수한 대신 고객의 구매 횟수가 늘었고, 아마존은 ‘배송비를 생각하지 않는 습관’을 팔았습니다. 이후 프라임은 아마존의 가장 큰 성장 엔진이 되었습니다.",
+        "explain": "구독은 가격이 아니라 행동의 설계입니다. 한 번 결제하면 고객은 그 돈을 회수하기 위해 더 자주 옵니다.",
+        "source": "아마존 프라임 출시(2005) / 아마존 연차보고서",
+        "principle": "손해 보는 가격이 습관을 만들고, 습관이 이익을 만든다."
+      }
+    ],
+    "principles": [
+      "임금은 시장을 만드는 투자다.",
+      "가격은 광고가 아니라 구조로 약속한다.",
+      "손해 보는 가격이 습관을 만들고, 습관이 이익을 만든다."
+    ],
+    "summary": "오늘의 세 결정은 모두 숫자로 시작해 습관으로 끝났습니다. 임금, 마진, 연회비 — 가격을 정하는 일이 곧 시장을 설계하는 일이었습니다."
+  },
+  {
+    "id": 8,
+    "date": "2026-12-13",
+    "series": "틀린 결정",
+    "theme": "발명한 회사가 진 이유",
+    "sub": "가장 먼저 만든 사람들이 놓친 것",
+    "place": "로체스터 · 팰로앨토 · 뉴욕",
+    "qs": [
+      {
+        "id": "d8q1",
+        "title": "1975년의 발명",
+        "year": "1975",
+        "place": "로체스터",
+        "scenario": "1975년, 코닥의 엔지니어 스티븐 사슨은 손바닥만 한 기계로 사진을 찍어 TV 화면에 띄우는 데 성공합니다. 세계 최초의 디지털 카메라였습니다. 사진 필름을 만드는 회사에서 나온 발명이었습니다.",
+        "question": "코닥은 이 발명을 어떻게 했을까요?",
+        "choices": ["즉시 사업화해 시장을 열었다", "필름 사업에 영향이 없도록 사업화를 미뤘다", "특허를 팔아 이익을 냈다"],
+        "answer": 1,
+        "outcome": "코닥은 디지털 카메라를 사업화하지 않았습니다. 필름과 인화 매출을 지키기 위해서였습니다. 디지털 카메라는 다른 회사들이 먼저 시장에 냈고, 코닥은 2012년 파산을 신청했습니다.",
+        "explain": "코닥은 기술을 몰라서 진 것이 아닙니다. 가장 먼저 발명했습니다. 자기의 좋은 사업을 지키려다, 자기를 대체할 시장을 미뤘습니다.",
+        "source": "코닥 디지털 카메라 개발사 / 코닥 파산(2012) 보도",
+        "principle": "지금의 매출을 지키는 결정이, 내일의 회사를 지운다."
+      },
+      {
+        "id": "d8q2",
+        "title": "책상 위의 미래",
+        "year": "1973",
+        "place": "팰로앨토",
+        "scenario": "1973년, 제록스의 연구소 PARC에서 화면에 창을 띄우고 마우스로 누르는 컴퓨터가 만들어집니다. 오늘 우리가 쓰는 컴퓨터의 원형이었습니다. 제록스는 복사기를 팔아 큰 이익을 내고 있었습니다.",
+        "question": "제록스는 이 기술로 무엇을 했을까요?",
+        "choices": ["상용화하지 못했고, 다른 회사들이 가져갔다", "직접 PC 시장을 열었다", "복사기에 접목해 큰 성공을 거두었다"],
+        "answer": 0,
+        "outcome": "제록스는 이 기술을 상용화하지 못했습니다. 1979년 스티브 잡스가 PARC를 방문해 그 화면을 보고 매킨토시에 옮겼습니다. 마이크로소프트도 같은 길을 걸었습니다.",
+        "explain": "발명과 사업화 사이에는 조직의 의지가 필요합니다. 연구소가 만든 미래를 본업이 받아들이지 못하면, 그 미래는 경쟁사의 것이 됩니다.",
+        "source": "제록스 PARC / 매킨토시 개발사",
+        "principle": "발명은 만든 사람의 것이 아니라, 사업화한 사람의 것이다."
+      },
+      {
+        "id": "d8q3",
+        "title": "장난감이라고 부른 회사",
+        "year": "1876",
+        "place": "뉴욕",
+        "scenario": "1876년, 알렉산더 그레이엄 벨은 전화기 특허를 큰 전신 회사에 팔려고 했습니다. 회사는 그것을 ‘전기 장난감’으로 봤고, 제안을 거절했습니다. 그리고 얼마 뒤, 그 회사는 직접 전화 사업에 뛰어듭니다.",
+        "question": "벨의 특허를 사지 않은 회사는?",
+        "choices": ["IBM", "에디슨 전기", "웨스턴 유니언"],
+        "answer": 2,
+        "outcome": "웨스턴 유니언은 벨의 제안을 거절했습니다. 전화가 통신의 표준이 되자 자체 전화 사업을 시작했지만, 특허 소송에서 밀렸습니다. 벨의 회사가 오늘의 AT&T로 이어집니다.",
+        "explain": "기존 사업이 잘 되고 있을 때, 새 기술은 장난감으로 보입니다. 그 판단이 틀렸다는 것은 늘 몇 년 뒤에 증명됩니다.",
+        "source": "벨 전화기 특허(1876) / 웨스턴 유니언 관련 사료",
+        "principle": "잘될 때의 거절은, 가장 비싼 거절이다."
+      }
+    ],
+    "principles": [
+      "지금의 매출이 내일의 회사를 지우지 않게 하라.",
+      "발명은 사업화한 사람의 것이다.",
+      "잘될 때의 거절이 가장 비싸다."
+    ],
+    "summary": "세 회사 모두 기술이 없어서 진 것이 아닙니다. 더 좋은 사업이 있어서, 그 사업을 지키려다 졌습니다."
+  },
+  {
+    "id": 9,
+    "date": "2026-12-14",
+    "series": "협상의 결정",
+    "theme": "0.5%를 포기한 사람들",
+    "sub": "확실성에는 얼마를 지불해야 하는가",
+    "place": "샌버너디노 · 프리몬트",
+    "qs": [
+      {
+        "id": "d9q1",
+        "title": "형제의 계약",
+        "year": "1954",
+        "place": "샌버너디노",
+        "scenario": "1954년, 밀크셰이크 기계 세일즈맨 레이 크록이 맥도날드 형제의 가게를 찾아갑니다. 그는 프랜차이즈 사업을 제안하고, 계약에 따라 가맹점 매출의 0.5%를 형제에게 주기로 합니다. 1961년, 크록은 회사를 사겠다고 합니다.",
+        "question": "형제들은 무엇을 택했을까요?",
+        "choices": ["270만 달러를 한 번에 받고 로열티를 포기한다", "0.5% 로열티를 계속 받는다", "회사 지분 50%를 받는다"],
+        "answer": 0,
+        "outcome": "형제들은 270만 달러를 일시금으로 받고 로열티를 포기했습니다. 크록은 그 돈으로 회사를 인수했습니다. 맥도날드가 세계 최대 외식 기업이 되면서 그 0.5%의 가치는 수억 달러 규모가 되었습니다.",
+        "explain": "일시금은 확실하고, 로열티는 미래에 달려 있습니다. 협상에서 확실성에 얼마의 값을 매길지가 결정의 전부입니다.",
+        "source": "맥도날드 공식 연혁 / NYT 리처드 맥도날드 부고(1998)",
+        "principle": "확실성을 살 때는, 미래의 성장을 얼마로 보는지 먼저 계산하라."
+      },
+      {
+        "id": "d9q2",
+        "title": "프리몬트의 빈 공장",
+        "year": "1984",
+        "place": "프리몬트",
+        "scenario": "1980년대, 도요타는 미국에 공장이 필요했습니다. 그러나 미국은 일본차에 적대적이었고, 도요타는 미국 노동조합을 다루는 법을 몰랐습니다. GM은 작은 차를 만들 기술이 필요했습니다.",
+        "question": "도요타가 택한 방법은?",
+        "choices": ["미국에 단독 공장을 세운다", "수출만 늘린다", "GM과 합작해 폐쇄된 공장을 다시 돌린다"],
+        "answer": 2,
+        "outcome": "1984년 도요타와 GM은 캘리포니아 프리몬트의 폐쇄 공장을 합작사 NUMMI로 다시 가동했습니다. 도요타는 미국의 노동과 정치를 배웠고, GM은 린 생산 방식을 배웠습니다. 이 공장은 훗날 테슬라가 인수합니다.",
+        "explain": "적과 손잡는 이유는 우정이 아니라 서로의 결핍입니다. 내가 모르는 것을 가진 사람과의 협상이 가장 빠른 학습입니다.",
+        "source": "NUMMI 합작(1984) 보도 / GM·도요타 사사",
+        "principle": "내가 모르는 것을 가진 사람과 손잡아라. 그게 가장 빠른 학습이다."
+      },
+      {
+        "id": "d9q3",
+        "title": "20개월 된 사이트",
+        "year": "2006",
+        "place": "샌브루노",
+        "scenario": "2006년, 구글은 20개월 된 동영상 사이트를 인수합니다. 사이트에는 저작권 침해 영상이 넘쳤고, 수익은 거의 없었습니다. 구글은 사용자와 트래픽, 그리고 검색 다음의 화면을 사려 했습니다.",
+        "question": "구글이 유튜브에 지불한 금액은?",
+        "choices": ["1억 6,500만 달러", "16억 5,000만 달러", "165억 달러"],
+        "answer": 1,
+        "outcome": "2006년 10월, 구글은 유튜브를 약 16억 5,000만 달러에 인수했습니다. 당시에는 과대 지불이라는 비판이 많았습니다. 오늘 유튜브는 구글의 가장 큰 광고 매출원 중 하나입니다.",
+        "explain": "가격은 회사의 현재가 아니라 미래의 자리로 정해집니다. 비싸 보이는 가격도, 그 자리가 없으면 살 수 없습니다.",
+        "source": "구글-유튜브 인수 발표(2006-10-09) / 언론 보도",
+        "principle": "가격은 현재가 아니라, 그 자리의 미래로 정해진다."
+      }
+    ],
+    "principles": [
+      "확실성에도 가격이 있다. 미래의 성장을 숫자로 봐라.",
+      "결핍을 가진 사람과 손잡아라.",
+      "가격은 현재가 아니라, 그 자리의 미래로 정해진다."
+    ],
+    "summary": "세 협상 모두 상대가 확실성을 원하거나, 결핍을 가진 순간을 붙잡았습니다. 좋은 협상은 좋은 타이밍에서 시작됩니다."
+  },
+  {
+    "id": 10,
+    "date": "2026-12-15",
+    "series": "제국의 결정",
+    "theme": "주도권을 넘긴 결정",
+    "sub": "이익은 누구의 것이 되는가",
+    "place": "보카레이턴 · 애틀랜타 · 산타클라라",
+    "qs": [
+      {
+        "id": "d10q1",
+        "title": "직접 만들지 않은 컴퓨터",
+        "year": "1981",
+        "place": "보카레이턴",
+        "scenario": "1980년, IBM은 개인용 컴퓨터 시장에 늦게 뛰어들었습니다. 개발 기간은 1년. IBM은 부품과 소프트웨어를 외부에서 사기로 합니다. 운영체제는 마이크로소프트, CPU는 인텔에서 가져옵니다.",
+        "question": "이 결정은 IBM에 어떤 결과를 가져왔을까요?",
+        "choices": ["호환 PC가 늘며 주도권을 잃었다", "부품을 모두 통제해 시장을 독점했다", "개인용 컴퓨터 시장에서 철수했다"],
+        "answer": 0,
+        "outcome": "IBM PC는 성공했지만, 공개된 구조 덕분에 수많은 호환 PC가 나왔습니다. 운영체제와 CPU는 마이크로소프트와 인텔의 것이 되었고, 두 회사가 PC 산업의 이익을 가져갔습니다. IBM은 2005년 PC 사업을 레노버에 매각했습니다.",
+        "explain": "빠르게 만들기 위해 빌린 부품이 산업의 이익을 가져갔습니다. 무엇을 직접 만들지의 결정이, 누가 이익을 가져갈지를 정합니다.",
+        "source": "IBM PC 개발사(1981) / 레노버 매각(2005) 보도",
+        "principle": "무엇을 빌릴지의 결정이, 누가 이익을 가져갈지를 정한다."
+      },
+      {
+        "id": "d10q2",
+        "title": "되돌린 맛",
+        "year": "1985",
+        "place": "애틀랜타",
+        "scenario": "1985년, 코카콜라는 99년 만에 처음으로 콜라의 맛을 바꿉니다. 20만 명의 맛 테스트에서 새 맛이 더 좋다는 결과가 나왔습니다. 그러나 출시 직후 항의 전화가 하루 8,000통씩 걸려왔습니다.",
+        "question": "코카콜라는 어떻게 했을까요?",
+        "choices": ["끝까지 새 맛을 고수했다", "79일 만에 원래 맛을 되살렸다", "가격을 올려 수요를 줄였다"],
+        "answer": 1,
+        "outcome": "1985년 7월 11일, 출시 79일 만에 원래 맛이 ‘코카콜라 클래식’으로 돌아왔습니다. 항의 전화는 브랜드에 대한 애정의 표현이었고, 클래식은 오히려 더 많이 팔렸습니다.",
+        "explain": "맛 테스트는 취향을 재지만 습관과 기억은 재지 못합니다. 데이터가 틀린 것이 아니라, 데이터가 다룰 수 없는 것이 있었습니다.",
+        "source": "코카콜라 공식 역사 자료 / New Coke(1985)",
+        "principle": "데이터가 재지 못하는 것에는, 습관과 기억이 있다."
+      },
+      {
+        "id": "d10q3",
+        "title": "새 CEO라면",
+        "year": "1985",
+        "place": "산타클라라",
+        "scenario": "1985년, 인텔은 창업 이래 해 온 메모리(D램) 사업에서 일본 기업에 밀리고 있었습니다. 경영진은 계속할지, 다른 사업에 집중할지 결정해야 했습니다. 앤디 그로브는 이렇게 물었습니다. ‘우리가 쫓겨나고 새 CEO가 온다면, 그는 무엇을 할까?’",
+        "question": "인텔이 내린 결정은?",
+        "choices": ["메모리 생산을 늘려 승부한다", "일본 기업과 합작한다", "메모리에서 손을 떼고 마이크로프로세서에 집중한다"],
+        "answer": 2,
+        "outcome": "인텔은 D램 사업에서 철수하고 마이크로프로세서에 집중했습니다. PC의 확산과 함께 인텔은 반도체 산업의 중심이 되었습니다. 그로브는 이 결정을 ‘전략적 전환점’이라고 불렀습니다.",
+        "explain": "버리는 결정은 실패의 인정이 아니라 자원의 재배치입니다. 이미 지고 있는 싸움에서 나오는 것이 가장 어려운 결정입니다.",
+        "source": "앤드루 그로브 『Only the Paranoid Survive』(1996) / 인텔 사사",
+        "principle": "지고 있는 싸움에서 나오는 것이, 가장 어려운 결정이다."
+      }
+    ],
+    "principles": [
+      "무엇을 직접 만들지의 결정이 이익의 주인을 정한다.",
+      "데이터가 재지 못하는 습관을 보라.",
+      "지는 싸움에서 나오는 결단이 회사를 살린다."
+    ],
+    "summary": "세 결정 모두 무엇을 남기고 무엇을 버릴지에 관한 것이었습니다. 주도권은 결국, 버릴 줄 아는 쪽으로 갑니다."
+  }
+];
+
+/* ───────────── storage / stats ───────────── */
+var KEY = "dqz1.ans.";
+var TODAY = new Date();
+var START = parseD(DAYS[0].date);
+var END = parseD(DAYS[DAYS.length - 1].date);
+var TODAY_STR = dstr(TODAY);
+var BY_DATE = {};
+for (var i0 = 0; i0 < DAYS.length; i0++) { BY_DATE[DAYS[i0].date] = DAYS[i0]; }
+
+function pad(n) { return n < 10 ? "0" + n : "" + n; }
+function dstr(d) { return d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate()); }
+function parseD(s) { var p = s.split("-"); return new Date(Number(p[0]), Number(p[1]) - 1, Number(p[2])); }
+function esc(s) { return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;"); }
+function getAns(id) {
+  try {
+    var v = localStorage.getItem(KEY + id);
+    if (v === null || v === "") return -1;
+    var n = Number(v);
+    return (isNaN(n) || n < 0) ? -1 : n;
+  } catch (e) { return -1; }
+}
+function setAns(id, idx) { try { localStorage.setItem(KEY + id, String(idx)); } catch (e) {} }
+function answeredCount(day) { var n = 0; for (var i = 0; i < day.qs.length; i++) { if (getAns(day.qs[i].id) >= 0) n++; } return n; }
+function isComplete(day) { return answeredCount(day) === day.qs.length; }
+function dayScore(day) { var n = 0; for (var i = 0; i < day.qs.length; i++) { if (getAns(day.qs[i].id) === day.qs[i].answer) n++; } return n; }
+function dayById(id) { for (var i = 0; i < DAYS.length; i++) { if (DAYS[i].id === id) return DAYS[i]; } return null; }
+function todayDay() {
+  if (BY_DATE[TODAY_STR]) return BY_DATE[TODAY_STR];
+  if (TODAY < START) return DAYS[0];
+  return DAYS[DAYS.length - 1];
+}
+function outOfRange() { return !BY_DATE[TODAY_STR]; }
+function streak() {
+  var d = new Date(TODAY.getFullYear(), TODAY.getMonth(), TODAY.getDate());
+  var s = BY_DATE[dstr(d)];
+  if (!s || !isComplete(s)) d.setDate(d.getDate() - 1);
+  var n = 0, guard = 0;
+  while (guard++ < 400) {
+    var day = BY_DATE[dstr(d)];
+    if (!day || !isComplete(day)) break;
+    n++;
+    d.setDate(d.getDate() - 1);
+  }
+  return n;
+}
+function totals() {
+  var a = 0, c = 0, sets = 0;
+  for (var i = 0; i < DAYS.length; i++) {
+    var d = DAYS[i];
+    if (isComplete(d)) sets++;
+    for (var j = 0; j < d.qs.length; j++) {
+      var v = getAns(d.qs[j].id);
+      if (v >= 0) { a++; if (v === d.qs[j].answer) c++; }
+    }
+  }
+  return { answered: a, correct: c, pct: a ? Math.round(c / a * 100) : 0, sets: sets, total: 30 };
+}
+function seriesStats() {
+  var names = ["창업자의 결정", "제국의 결정", "협상의 결정", "돈의 결정", "틀린 결정"];
+  var out = [];
+  for (var k = 0; k < names.length; k++) {
+    var a = 0, c = 0, t = 0;
+    for (var i = 0; i < DAYS.length; i++) {
+      if (DAYS[i].series !== names[k]) continue;
+      t += DAYS[i].qs.length;
+      for (var j = 0; j < DAYS[i].qs.length; j++) {
+        var v = getAns(DAYS[i].qs[j].id);
+        if (v >= 0) { a++; if (v === DAYS[i].qs[j].answer) c++; }
+      }
+    }
+    out.push({ name: names[k], answered: a, correct: c, total: t });
+  }
+  return out;
+}
+function firstUnanswered(day) {
+  for (var i = 0; i < day.qs.length; i++) { if (getAns(day.qs[i].id) < 0) return i; }
+  return 0;
+}
+function koDate(s) {
+  var d = parseD(s);
+  var wd = ["일", "월", "화", "수", "목", "금", "토"][d.getDay()];
+  return (d.getMonth() + 1) + "월 " + d.getDate() + "일 " + wd + "요일";
+}
+function shortDate(s) { var d = parseD(s); return (d.getMonth() + 1) + "." + d.getDate(); }
+
+/* ───────────── icons ───────────── */
+var COIN = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">'
+  + '<circle cx="12" cy="12" r="10.3" stroke="currentColor" stroke-width="1.5"/>'
+  + '<path d="M6.4 14.2h11.2l-1.7 2.6H8.1z" fill="currentColor"/>'
+  + '<path d="M8.9 14c.9-2.3 5.3-2.3 6.2 0" stroke="currentColor" stroke-width="1.2"/>'
+  + '<path d="M11 11.6V8.5M13.4 11.6V8.3" stroke="currentColor" stroke-width="1.1"/>'
+  + '<path d="M13.4 8.3h2.9l-.8 1.3.8 1.3h-2.9z" fill="currentColor"/>'
+  + '</svg>';
+var TURTLE = '<svg viewBox="0 0 120 120" fill="none" aria-hidden="true">'
+  + '<path d="M18 74h84l-12 16H30z" fill="currentColor"/>'
+  + '<path d="M32 73c6-20 50-20 56 0" stroke="currentColor" stroke-width="5" fill="none"/>'
+  + '<path d="M52 66V40M68 66V37" stroke="currentColor" stroke-width="4"/>'
+  + '<path d="M68 37h16l-5 8 5 8H68z" fill="currentColor"/>'
+  + '<path d="M18 74 8 58l18 6" fill="currentColor"/>'
+  + '</svg>';
+var CHEV = '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M9 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+var ARROW = '<svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 5l-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+var ICON_TODAY = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-4.5v-6h-5v6H5a1 1 0 0 1-1-1z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>';
+var ICON_ARCHIVE = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="5" rx="1.6" stroke="currentColor" stroke-width="1.7"/><path d="M5.5 9v9.4A1.6 1.6 0 0 0 7.1 20h9.8a1.6 1.6 0 0 0 1.6-1.6V9M10 13h4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>';
+var ICON_RECORD = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19V9M12 19V5M19 19v-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3 21h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>';
+var ICON_HOME = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>';
+
+/* ───────────── state & render ───────────── */
+var state = { view: "home", dayId: 1, idx: 0, picked: -1, filter: "전체", summary: false, tab: "home" };
+var app = document.getElementById("app");
+
+function curDay() { return dayById(state.dayId) || todayDay(); }
+
+function tabbar() {
+  var t = function (key, label, icon) {
+    var on = state.view === key ? " on" : "";
+    return '<button class="tab' + on + '" data-act="tab" data-tab="' + key + '">' + icon + '<span>' + label + '</span></button>';
+  };
+  return '<nav class="tabbar"><div class="inner">'
+    + t("home", "오늘", ICON_TODAY)
+    + t("archive", "아카이브", ICON_ARCHIVE)
+    + t("record", "내 기록", ICON_RECORD)
+    + '</div></nav>';
+}
+
+function coinRow(day) {
+  var h = '<div class="coins">';
+  for (var i = 0; i < day.qs.length; i++) {
+    var v = getAns(day.qs[i].id);
+    var cls = "coin";
+    if (v >= 0) cls += (v === day.qs[i].answer) ? " done" : " x";
+    else if (state.view === "quiz" && i === state.idx) cls += " now";
+    h += '<div class="' + cls + '">' + (i + 1) + '</div>';
+  }
+  return h + '</div>';
+}
+
+function viewHome() {
+  var day = todayDay();
+  var done = answeredCount(day);
+  var complete = isComplete(day);
+  var sc = dayScore(day);
+  var st = streak();
+  var ctaLabel = complete ? "해설과 3원칙 보기" : (done > 0 ? "이어서 풀기 (" + done + "/3)" : "오늘의 3문제 시작");
+
+  var h = '<header class="bar"><div class="wordmark">' + COIN + '결정퀴즈</div>'
+    + '<div class="streak">' + COIN + '<b>' + st + '</b>일</div></header>';
+
+  h += '<div class="page">';
+  h += '<p class="date">' + koDate(TODAY_STR) + '</p>';
+  h += '<h1>오늘의 결정</h1>';
+  h += '<p class="lede">3문제, 3분. 실제 기업의 결정과 내 선택을 비교합니다.</p>';
+
+  h += '<section class="card hero">';
+  h += '<div class="hero-meta"><span class="pill">Day ' + day.id + '</span><span class="muted">' + esc(day.series) + '</span></div>';
+  h += '<h2 class="theme">' + esc(day.theme) + '</h2>';
+  h += '<p class="sub">' + esc(day.sub) + '</p>';
+  h += coinRow(day);
+  if (complete) {
+    h += '<p class="muted" style="margin:0 0 16px">3문제 중 <b style="color:var(--ink)">' + sc + '문제</b> 정답 · 연속 ' + st + '일</p>';
+  } else if (done > 0) {
+    h += '<p class="muted" style="margin:0 0 16px">' + done + '문제 완료 · ' + (3 - done) + '문제 남았습니다</p>';
+  }
+  h += '<button class="cta" data-act="start">' + ctaLabel + '</button>';
+  h += '</section>';
+
+  h += '<section class="card">';
+  h += '<p class="kicker">오늘의 3문제</p><div class="qlist">';
+  for (var i = 0; i < day.qs.length; i++) {
+    var q = day.qs[i], v = getAns(q.id);
+    var mark = v >= 0 ? (v === q.answer ? '<span class="mark ok">정답</span>' : '<span class="mark no">오답</span>') : '';
+    h += '<div class="qrow"><span class="qnum">0' + (i + 1) + '</span><div class="qtitle">' + esc(q.title) + '</div>' + mark + '</div>';
+  }
+  h += '</div></section>';
+
+  h += '<section class="card"><p class="kicker">이번 주</p>' + weekStrip() + '</section>';
+
+  h += '<button class="card linkcard tight" data-act="tab" data-tab="archive">'
+    + '<span class="lc"><span class="lk">아카이브</span><span class="ls">10일 · 30문제, 전부 무료</span></span>' + CHEV + '</button>';
+
+  if (outOfRange()) {
+    h += '<div class="notecard">10일 세트(12월 6일 ~ 12월 15일)가 끝났습니다. 아카이브에서 모든 세트를 다시 볼 수 있습니다.</div>';
+  }
+  h += '<p class="foot">SY STUDIO · 「결정의 순간」</p>';
+  h += '</div>';
+  return h;
+}
+
+function weekStrip() {
+  var names = ["일", "월", "화", "수", "목", "금", "토"];
+  var h = '<div class="week">';
+  for (var i = 6; i >= 0; i--) {
+    var d = new Date(TODAY.getFullYear(), TODAY.getMonth(), TODAY.getDate() - i);
+    var ds = dstr(d);
+    var day = BY_DATE[ds];
+    var cls = "wcoin";
+    if (day && isComplete(day)) cls += " done";
+    if (ds === TODAY_STR) cls += " today";
+    var label = day ? (isComplete(day) ? "O" : String(parseD(ds).getDate())) : String(d.getDate());
+    h += '<div><div class="wd">' + names[d.getDay()] + '</div><div class="' + cls + '">' + label + '</div></div>';
+  }
+  return h + '</div>';
+}
+
+function viewQuiz() {
+  var day = curDay(), q = day.qs[state.idx];
+  var h = '<header class="bar"><button class="icon-btn" data-act="back" aria-label="뒤로">' + ARROW + '</button>'
+    + '<div class="qprog"><i style="width:' + Math.round(((state.idx + 1) / day.qs.length) * 100) + '%"></i></div>'
+    + '<span class="counter">' + (state.idx + 1) + '/' + day.qs.length + '</span></header>';
+  h += '<div class="page no-tab">';
+  h += '<div class="card sit">';
+  h += '<div class="sit-head"><span class="pill">' + esc(day.series) + '</span><span class="muted">' + esc(q.year) + ' · ' + esc(q.place) + '</span></div>';
+  h += '<p class="scenario">' + esc(q.scenario) + '</p>';
+  h += '<div class="turtle">' + TURTLE + '</div>';
+  h += '</div>';
+  h += '<h2 class="question">' + esc(q.question) + '</h2>';
+  h += '<div class="choices">';
+  var badges = ["A", "B", "C"];
+  for (var i = 0; i < q.choices.length; i++) {
+    h += '<button class="choice" data-act="choose" data-i="' + i + '"><span class="badge">' + badges[i] + '</span><span>' + esc(q.choices[i]) + '</span></button>';
+  }
+  h += '</div>';
+  h += '<p class="hint">정답은 하나입니다. 틀려도 괜찮아요 — 해설에서 실제 결과를 봅니다.</p>';
+  h += '</div>';
+  return h;
+}
+
+function viewReveal() {
+  var day = curDay(), idx = state.idx, q = day.qs[idx];
+  var picked = state.picked >= 0 ? state.picked : getAns(q.id);
+  var ok = picked === q.answer;
+  var last = idx === day.qs.length - 1;
+  var h = '<header class="bar"><button class="icon-btn" data-act="back" aria-label="닫기">' + ARROW + '</button>'
+    + '<span class="counter" style="margin-left:auto">Day ' + day.id + ' · ' + (idx + 1) + '/' + day.qs.length + '</span></header>';
+  h += '<div class="page no-tab">';
+  h += '<div class="verdict"><div class="stamp' + (ok ? "" : " no") + '">' + (ok ? "O" : "X") + '</div>'
+    + '<div><div class="v-main">' + (ok ? "정답입니다" : "아쉬워요") + '</div>'
+    + '<div class="v-sub">' + (ok ? "실제 결정과 같은 선택을 했습니다." : "실제 결정은 달랐습니다. 왜 그랬는지 봅시다.") + '</div>'
+    + (last ? '<div class="v-score">3문제 중 ' + dayScore(day) + '문제 정답 · 아래에 오늘의 3원칙</div>' : '')
+    + '</div></div>';
+  h += '<div class="answerbox' + (ok ? "" : " no") + '">정답 · ' + esc(q.choices[q.answer]) + '</div>';
+  h += '<section class="card reveal"><p class="kicker">실제로는</p><p>' + esc(q.outcome) + '</p></section>';
+  h += '<section class="card reveal"><p class="kicker">왜 그랬을까</p><p>' + esc(q.explain) + '</p></section>';
+  h += '<div class="principle"><span>오늘의 원칙</span><p>' + esc(q.principle) + '</p></div>';
+  h += '<p class="src">출처 · ' + esc(q.source) + '</p>';
+
+  if (last) {
+    h += resultBlock(day);
+    h += '<div class="actions"><button class="cta" data-act="share">결과 카드 저장·공유</button>'
+      + '<button class="cta ghost" data-act="tab" data-tab="home">홈으로</button></div>';
+    h += '<p class="foot">기록은 미니앱에 저장됩니다. 앱을 닫아도 남습니다.</p>';
+  } else {
+    h += '<button class="cta" data-act="next">다음 문제</button>';
+  }
+  h += '</div>';
+  return h;
+}
+
+function resultBlock(day) {
+  var sc = dayScore(day);
+  var stn = streak();
+  var h = '<section class="card result">';
+  h += '<div class="result-top"><div><p class="kicker">Day ' + day.id + ' 완료</p>'
+    + '<div class="score"><b>' + sc + '</b><span>/' + day.qs.length + '</span></div></div>'
+    + '<span class="pill">' + (stn > 0 ? "연속 " + stn + "일" : (isComplete(day) ? "완료" : "진행 중")) + '</span></div>';
+  h += '<div class="recap">';
+  for (var i = 0; i < day.qs.length; i++) {
+    var q = day.qs[i], v = getAns(q.id);
+    var mark = v === q.answer ? '<span class="mark ok">정답</span>' : (v >= 0 ? '<span class="mark no">오답</span>' : '');
+    h += '<div class="qrow"><span class="qnum">0' + (i + 1) + '</span><div class="qtitle">' + esc(q.title) + '</div>' + mark + '</div>';
+  }
+  h += '</div>';
+  h += '<p class="kicker" style="margin-top:6px">오늘의 3원칙</p>';
+  h += '<ol class="principle-list">';
+  for (var k = 0; k < day.principles.length; k++) {
+    h += '<li><span class="pn">0' + (k + 1) + '</span><p>' + esc(day.principles[k]) + '</p></li>';
+  }
+  h += '</ol>';
+  h += '<p class="summaryline">' + esc(day.summary) + '</p>';
+  h += '</section>';
+  return h;
+}
+
+function viewResult() {
+  var day = curDay();
+  var h = '<header class="bar"><button class="icon-btn" data-act="back" aria-label="뒤로">' + ARROW + '</button>'
+    + '<span class="wordmark sub" style="margin-left:4px">Day ' + day.id + ' 정리</span></header>';
+  h += '<div class="page">';
+  h += '<h1 style="margin-top:8px">' + esc(day.theme) + '</h1>';
+  h += '<p class="lede">' + esc(day.series) + ' · ' + esc(day.place) + '</p>';
+  h += resultBlock(day);
+  h += '<div class="actions"><button class="cta" data-act="share">결과 카드 저장·공유</button>'
+    + '<button class="cta ghost" data-act="tab" data-tab="archive">아카이브 보기</button></div>';
+  h += '</div>';
+  return h;
+}
+
+function viewArchive() {
+  var h = '<header class="bar"><div class="wordmark">' + COIN + '결정퀴즈</div>'
+    + '<div class="streak">' + COIN + '<b>' + streak() + '</b>일</div></header>';
+  h += '<div class="page">';
+  h += '<h1 style="margin-top:8px">아카이브</h1>';
+  h += '<p class="lede">10일, 30문제. 전부 무료로 열려 있습니다. 오늘 이후 세트도 미리 풀 수 있어요.</p>';
+  var filters = ["전체", "창업자의 결정", "제국의 결정", "협상의 결정", "돈의 결정", "틀린 결정"];
+  h += '<div class="filters">';
+  for (var f = 0; f < filters.length; f++) {
+    var on = state.filter === filters[f] ? " on" : "";
+    var label = filters[f] === "전체" ? "전체" : filters[f].replace("의 결정", "");
+    h += '<button class="chip' + on + '" data-act="filter" data-f="' + filters[f] + '">' + label + '</button>';
+  }
+  h += '</div>';
+
+  var shown = 0;
+  for (var i = 0; i < DAYS.length; i++) {
+    var d = DAYS[i];
+    if (state.filter !== "전체" && d.series !== state.filter) continue;
+    shown++;
+    var done = answeredCount(d);
+    var complete = done === d.qs.length;
+    var isToday = d.date === TODAY_STR;
+    h += '<button class="daycard" data-act="open-day" data-day="' + d.id + '">'
+      + '<span class="dnum' + (isToday ? " today" : "") + '"><i>DAY</i><b>' + d.id + '</b></span>'
+      + '<span class="dc-main"><span class="dc-theme">' + esc(d.theme) + '</span>'
+      + '<span class="dc-sub">' + esc(d.series) + ' · ' + shortDate(d.date) + (isToday ? " · 오늘" : "") + '</span></span>'
+      + '<span class="dc-right"><span class="dc-stat' + (complete ? " full" : "") + '">' + done + '/3</span>' + CHEV + '</span>'
+      + '</button>';
+  }
+  if (!shown) h += '<div class="empty">이 시리즈의 세트가 아직 없습니다.</div>';
+  h += '<a class="promptlink" href="prompt:결정퀴즈에 다음 시즌으로 넣고 싶은 기업의 결정 사례가 있어. 「결정의 순간」으로 만들어줘.">다음 시즌에 넣고 싶은 결정 사례 보내기</a>';
+  h += '<p class="foot">SY STUDIO · 「결정의 순간」</p>';
+  h += '</div>';
+  return h;
+}
+
+function viewRecord() {
+  var t = totals();
+  var st = streak();
+  var h = '<header class="bar"><div class="wordmark">' + COIN + '결정퀴즈</div>'
+    + '<div class="streak">' + COIN + '<b>' + st + '</b>일</div></header>';
+  h += '<div class="page">';
+  h += '<h1 style="margin-top:8px">내 기록</h1>';
+  h += '<p class="lede">푼 만큼 쌓입니다. 기록은 미니앱에 저장됩니다.</p>';
+
+  h += '<section class="card"><p class="kicker">정답률</p>'
+    + '<div class="bigpct"><b>' + (t.answered ? t.pct : "—") + '</b>' + (t.answered ? '<span>%</span>' : '') + '</div>'
+    + '<p class="muted">푼 문제 ' + t.answered + ' · 맞힌 문제 ' + t.correct + '</p></section>';
+
+  h += '<div class="statrow">'
+    + '<div class="card"><p class="k">연속 출석</p><p class="v">' + st + '<small>일</small></p></div>'
+    + '<div class="card"><p class="k">완료한 세트</p><p class="v">' + t.sets + '<small>/10</small></p></div>'
+    + '</div>';
+
+  if (t.answered === 0) {
+    h += '<div class="card"><div class="empty">첫 문제를 풀면 기록이 시작됩니다.<br>오늘의 3문제는 3분이면 끝납니다.</div>'
+      + '<button class="cta small" data-act="tab" data-tab="home">오늘의 결정 풀기</button></div>';
+  }
+
+  h += '<section class="card"><p class="kicker">시리즈별 정답률</p><div class="bars">';
+  var ss = seriesStats();
+  for (var i = 0; i < ss.length; i++) {
+    var s = ss[i];
+    var pct = s.answered ? Math.round(s.correct / s.answered * 100) : 0;
+    h += '<div class="brow"><div class="bt"><span>' + s.name + '</span><b>' + s.correct + '/' + s.answered + '</b></div>'
+      + '<div class="track"><i style="width:' + pct + '%"></i></div></div>';
+  }
+  h += '</div></section>';
+
+  h += '<section class="card"><p class="kicker">30문항</p><div class="gridrows">';
+  for (var d = 0; d < DAYS.length; d++) {
+    var day = DAYS[d];
+    h += '<div class="grow"><span class="gd">D' + day.id + '</span><span class="gt">' + esc(day.theme) + '</span><div class="dots">';
+    for (var j = 0; j < day.qs.length; j++) {
+      var v = getAns(day.qs[j].id);
+      var cls = "dot";
+      if (v >= 0) cls += (v === day.qs[j].answer) ? " ok" : " no";
+      h += '<span class="' + cls + '"></span>';
+    }
+    h += '</div></div>';
+  }
+  h += '</div></section>';
+
+  h += '<div class="actions">';
+  if (t.answered > 0) {
+    h += '<button class="cta" data-act="share-record">결과 카드 저장·공유</button>';
+  }
+  h += '</div>';
+  h += '<p class="foot">SY STUDIO · 「결정의 순간」</p>';
+  h += '</div>';
+  return h;
+}
+
+function render() {
+  var html = "";
+  if (state.view === "home") html = viewHome();
+  else if (state.view === "quiz") html = viewQuiz();
+  else if (state.view === "reveal") html = viewReveal();
+  else if (state.view === "result") html = viewResult();
+  else if (state.view === "archive") html = viewArchive();
+  else if (state.view === "record") html = viewRecord();
+  if (state.view === "home" || state.view === "archive" || state.view === "record") html += tabbar();
+  app.innerHTML = html;
+  try { window.scrollTo(0, 0); } catch (e) {}
+}
+
+/* ───────────── actions ───────────── */
+function startDay(id, idx) {
+  state.dayId = id;
+  state.idx = idx;
+  state.picked = -1;
+  state.summary = false;
+  state.view = "quiz";
+  render();
+}
+
+function choose(i) {
+  var day = curDay(), q = day.qs[state.idx];
+  if (getAns(q.id) >= 0) return;
+  setAns(q.id, i);
+  state.picked = i;
+  state.view = "reveal";
+  render();
+}
+
+function next() {
+  var day = curDay();
+  if (state.idx < day.qs.length - 1) {
+    state.idx++;
+    state.picked = -1;
+    state.view = "quiz";
+    render();
+  } else {
+    state.view = "result";
+    render();
+  }
+}
+
+function shareTargetDay() {
+  var t = todayDay();
+  if (answeredCount(t) > 0) return t;
+  for (var i = DAYS.length - 1; i >= 0; i--) { if (answeredCount(DAYS[i]) > 0) return DAYS[i]; }
+  return null;
+}
+
+app.addEventListener("click", function (e) {
+  var el = e.target && e.target.closest ? e.target.closest("[data-act]") : null;
+  if (!el) return;
+  var act = el.getAttribute("data-act");
+  if (act === "start") {
+    var day = todayDay();
+    if (isComplete(day)) { state.dayId = day.id; state.view = "result"; state.summary = true; render(); }
+    else startDay(day.id, firstUnanswered(day));
+  } else if (act === "open-day") {
+    var id = Number(el.getAttribute("data-day"));
+    var d = dayById(id);
+    if (isComplete(d)) { state.dayId = id; state.view = "result"; render(); }
+    else startDay(id, firstUnanswered(d));
+  } else if (act === "choose") {
+    choose(Number(el.getAttribute("data-i")));
+  } else if (act === "next") {
+    next();
+  } else if (act === "tab") {
+    state.view = el.getAttribute("data-tab");
+    state.filter = "전체";
+    state.picked = -1;
+    render();
+  } else if (act === "filter") {
+    state.filter = el.getAttribute("data-f");
+    render();
+  } else if (act === "back") {
+    state.view = "home";
+    state.picked = -1;
+    render();
+  } else if (act === "share") {
+    shareCard(curDay());
+  } else if (act === "share-record") {
+    var sd = shareTargetDay();
+    if (sd) shareCard(sd);
+  }
+});
+
+/* ───────────── share card ───────────── */
+function roundRect(g, x, y, w, h, r) {
+  g.beginPath();
+  g.moveTo(x + r, y);
+  g.arcTo(x + w, y, x + w, y + h, r);
+  g.arcTo(x + w, y + h, x, y + h, r);
+  g.arcTo(x, y + h, x, y, r);
+  g.arcTo(x, y, x + w, y, r);
+  g.closePath();
+}
+function wrapText(g, text, x, y, maxW, lineH, maxLines) {
+  var chars = String(text).split("");
+  var line = "", lines = [], i, test;
+  for (i = 0; i < chars.length; i++) {
+    test = line + chars[i];
+    if (g.measureText(test).width > maxW && line !== "") { lines.push(line); line = chars[i]; }
+    else line = test;
+  }
+  if (line !== "") lines.push(line);
+  if (lines.length > maxLines) {
+    lines = lines.slice(0, maxLines);
+    lines[maxLines - 1] = lines[maxLines - 1].slice(0, Math.max(0, lines[maxLines - 1].length - 1)) + "…";
+  }
+  for (i = 0; i < lines.length; i++) {
+    g.fillText(lines[i], x, y + i * lineH);
+  }
+  return lines.length;
+}
+
+function shareCard(day) {
+  if (!day) return;
+  var c = document.getElementById("sharecanvas");
+  if (!c || !c.getContext) return;
+  var W = 1080, H = 1350;
+  c.width = W; c.height = H;
+  var g = c.getContext("2d");
+  if (!g) return;
+  var sc = dayScore(day), st = streak();
+
+  g.fillStyle = "#F2F4F6"; g.fillRect(0, 0, W, H);
+  g.fillStyle = "#FFFFFF"; roundRect(g, 48, 48, W - 96, H - 96, 48); g.fill();
+
+  /* header */
+  g.fillStyle = "#3182F6"; g.font = '700 34px Pretendard, -apple-system, sans-serif';
+  g.textAlign = "left"; g.fillText("결정퀴즈", 108, 150);
+  g.textAlign = "right"; g.fillStyle = "#9AA4B2"; g.font = '500 30px Pretendard, -apple-system, sans-serif';
+  g.fillText(day.date.replace(/-/g, "."), W - 108, 150);
+  g.textAlign = "left";
+
+  g.fillStyle = "#6B7684"; g.font = '700 30px Pretendard, -apple-system, sans-serif';
+  g.fillText("오늘의 결정 · " + day.series, 108, 246);
+
+  g.fillStyle = "#191F28"; g.font = '800 76px Pretendard, -apple-system, sans-serif';
+  wrapText(g, day.theme, 108, 340, W - 216, 92, 2);
+
+  /* score */
+  g.fillStyle = "#191F28"; g.font = '700 168px "Barlow Condensed", Pretendard, sans-serif';
+  g.fillText(String(sc), 104, 660);
+  var sw = g.measureText(String(sc)).width;
+  g.fillStyle = "#9AA4B2"; g.font = '600 76px "Barlow Condensed", Pretendard, sans-serif';
+  g.fillText("/ " + day.qs.length, 104 + sw + 16, 656);
+
+  g.fillStyle = "#6B7684"; g.font = '600 32px Pretendard, -apple-system, sans-serif';
+  g.fillText("3문제 중 " + sc + "문제 정답 · 연속 " + st + "일", 108, 716);
+
+  /* divider */
+  g.strokeStyle = "#E5E8EB"; g.lineWidth = 2;
+  g.beginPath(); g.moveTo(108, 776); g.lineTo(W - 108, 776); g.stroke();
+
+  /* principles */
+  g.fillStyle = "#3182F6"; g.font = '700 26px Pretendard, -apple-system, sans-serif';
+  g.fillText("오늘의 3원칙", 108, 840);
+  var y = 884;
+  for (var i = 0; i < day.principles.length; i++) {
+    g.fillStyle = "#3182F6"; g.font = '700 28px "Barlow Condensed", Pretendard, sans-serif';
+    g.fillText("0" + (i + 1), 108, y + 3);
+    g.fillStyle = "#191F28"; g.font = '600 30px Pretendard, -apple-system, sans-serif';
+    var n = wrapText(g, day.principles[i], 160, y, W - 300, 40, 2);
+    y += Math.max(1, n) * 40 + 20;
+  }
+
+  /* bottom */
+  g.fillStyle = "#9AA4B2"; g.font = '500 26px Pretendard, -apple-system, sans-serif';
+  g.textAlign = "center";
+  g.fillText("매일 3문제 · 실제 결정과 비교하는 퀴즈", W / 2, H - 128);
+  g.fillStyle = "#3182F6"; g.font = '700 26px Pretendard, -apple-system, sans-serif';
+  g.fillText("SY STUDIO · 「결정의 순간」", W / 2, H - 86);
+  g.textAlign = "left";
+
+  var url;
+  try { url = c.toDataURL("image/png"); } catch (e) { return; }
+
+  var sheet = document.getElementById("sheet");
+  var img = document.getElementById("sheetimg");
+  if (sheet && img) {
+    img.src = url;
+    sheet.className = "sheet on";
+  }
+
+  var a = document.createElement("a");
+  a.href = url;
+  a.download = "결정퀴즈_" + day.date + ".png";
+  document.body.appendChild(a);
+  a.click();
+  setTimeout(function () { if (a.parentNode) a.parentNode.removeChild(a); }, 1500);
+}
+
+/* ───────────── boot ───────────── */
+(function () {
+  var sheet = document.getElementById("sheet");
+  var close = document.getElementById("sheetclose");
+  function hide() { if (sheet) sheet.className = "sheet"; }
+  if (close) close.addEventListener("click", hide);
+  if (sheet) sheet.addEventListener("click", function (e) { if (e.target === sheet) hide(); });
+})();
+
+state.dayId = todayDay().id;
+render();
+
+window.QZ = {
+  DAYS: DAYS,
+  getAns: getAns, setAns: setAns,
+  dayScore: dayScore, isComplete: isComplete, streak: streak,
+  totals: totals, seriesStats: seriesStats, todayDay: todayDay
+};
+</script>
+</body>
+</html>

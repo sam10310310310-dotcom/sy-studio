@@ -22,12 +22,19 @@ SY STUDIO의 공식 웹사이트입니다. GitHub Pages로 배포되며, 별도 
 | `index.html` | 페이지 본문 (KR 기본, `data-en` 속성에 영문 문안) |
 | `styles.css` | 미드나잇 잉크 · 앤티크 골드 다크 시네마 UI |
 | `app.js` | 채널 설정(`CHANNELS`), 편성표 데이터(`SCHEDULE`), KR/EN 전환 |
-| `assets/` | 포스터 · 배너 · 채널별 포스터 컷 · 파비콘 |
+| `assets/` | 포스터 · 배너 · 채널별 포스터 컷 · 파비콘 · 음원(`assets/audio/`) |
+| `blog/` | SEO 블로그 — `posts.json` + `content/` → `build.py`로 생성. [blog/README.md](blog/README.md) |
+| `music/` | 1호곡 「별빛 시그널」 가사 · 음원 재생 페이지 |
+| `quiz/` | 결정퀴즈 웹 버전 (10일 30문항) |
+| `content.css` | 블로그 · 소개 · 문의 · 음악 페이지 공용 스타일 |
+| `about.html` · `privacy.html` · `contact.html` | 소개 · 개인정보처리방침 · 문의 (AdSense 정책 필수 페이지) |
+| `ads.txt` · `robots.txt` · `sitemap.xml` | AdSense 게시자 확인, 크롤러 안내, 사이트맵 |
 
 ## 고치는 곳
 
 - **채널 주소·핸들**: `app.js`의 `CHANNELS` 객체. 페이지 안의 모든 채널 링크와 핸들이 여기서 채워집니다.
 - **편성표**: `app.js`의 `SCHEDULE` 배열 (요일·시간대·프로그램명).
 - **문안**: `index.html`의 `data-en` 속성이 영문, 태그 안의 글이 국문입니다.
+- **블로그 글**: `blog/posts.json` + `blog/content/<slug>.html`을 고치고 `python3 blog/build.py`. [blog/README.md](blog/README.md)
 
 © 2026 SY STUDIO

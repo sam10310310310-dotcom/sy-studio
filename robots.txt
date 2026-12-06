@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# 채널·블로그 전체 수집 허용. 이미지·영상 미리보기 허용.
+Sitemap: https://sam10310310310-dotcom.github.io/sy-studio/sitemap.xml

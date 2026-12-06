@@ -1,0 +1,161 @@
+{
+  "site": {
+    "name": "SY STUDIO",
+    "url": "https://sam10310310310-dotcom.github.io/sy-studio",
+    "blogUrl": "https://sam10310310310-dotcom.github.io/sy-studio/blog/",
+    "description": "네 개의 상영관, 하나의 방송국. SY STUDIO의 채널·제작기·편성 안내를 정리하는 블로그.",
+    "language": "ko-KR",
+    "author": "SY STUDIO",
+    "adsenseClient": "ca-pub-1526933786067611"
+  },
+  "posts": [
+    {
+      "slug": "sy-cinema-byeolbit-signal",
+      "title": "SY 시네마 — AI 시네마틱 유튜브 스튜디오와 「별빛 시그널」 프로젝트",
+      "navTitle": "SY 시네마 · 별빛 시그널",
+      "description": "매일 18:00 네 개 상영관의 편성을 60초로 알리는 SY 시네마. 1호 프로젝트 「별빛 시그널」과 AI 시네마틱 영상 제작 5단계를 정리했습니다.",
+      "excerpt": "영화관처럼 상영표를 먼저 보여주는 채널. SY 시네마의 편성 구조와 「별빛 시그널」이 음원·티저·쇼츠·본편으로 갈라지는 방식을 소개합니다.",
+      "date": "2026-12-06",
+      "updated": "2026-12-06",
+      "category": "채널 소개",
+      "channel": {
+        "code": "CH 01",
+        "name": "SY 시네마",
+        "handle": "@SY시네마",
+        "url": "https://www.youtube.com/channel/UCTBbLW1uMu4uUW0E-PaZ9ng",
+        "color": "var(--ch01)"
+      },
+      "tags": ["SY 시네마", "별빛 시그널", "AI 영상 제작", "유튜브 채널 운영", "시네마틱"],
+      "ogImage": "assets/ch01.jpg",
+      "image": "assets/ch01.jpg",
+      "imageAlt": "SY 시네마 채널 포스터 컷",
+      "faq": [
+        {
+          "q": "SY 시네마는 무슨 채널인가요?",
+          "a": "네 개의 상영관으로 운영되는 SY STUDIO의 첫 번째 채널입니다. 매일 18:00(KST)에 오늘의 편성표를 60초 영상으로 먼저 알리고, 주간 라인업과 예고편을 올립니다."
+        },
+        {
+          "q": "「별빛 시그널」은 어디서 들을 수 있나요?",
+          "a": "SY STUDIO 사이트의 음악 페이지(/music/)에서 가사 전문과 함께 바로 재생할 수 있습니다. 유튜브 채널에는 티저와 본편이 순차적으로 공개됩니다."
+        },
+        {
+          "q": "AI로 만든 영상인가요?",
+          "a": "이미지와 사운드 생성에 AI 도구를 사용하고 편집은 SY STUDIO가 직접 합니다. AI를 사용한 사실은 영상 설명란과 페이지에 표시합니다."
+        }
+      ],
+      "featured": true,
+      "draft": false
+    },
+    {
+      "slug": "sy-10seconds-shorts-strategy",
+      "title": "10초 쇼츠가 이기는 이유 — SY 10초 K-레이스 설계와 편성 전략",
+      "navTitle": "SY 10초 · 쇼츠 전략",
+      "description": "10초 쇼츠는 짧은 영상이 아니라 다른 종류의 영상입니다. SY 10초의 K-레이스 포맷, 오방색 다섯 색, 제작 사양과 편성 전략을 정리했습니다.",
+      "excerpt": "선택과 결과가 10초 안에 끝나는 구조. 무언어 쇼츠가 언어 장벽을 넘고 반복 재생을 만드는 방식을 SY 10초의 실제 포맷으로 설명합니다.",
+      "date": "2026-12-06",
+      "updated": "2026-12-06",
+      "category": "쇼츠 전략",
+      "channel": {
+        "code": "CH 03",
+        "name": "SY 10초",
+        "handle": "@SY10seconds",
+        "url": "https://www.youtube.com/channel/UCr8BV7o6IZ-FdIN7EZlhkbQ",
+        "color": "var(--ch03)"
+      },
+      "tags": ["유튜브 쇼츠", "SY 10초", "K-레이스", "숏폼 전략", "오방색"],
+      "ogImage": "assets/ch03.jpg",
+      "image": "assets/ch03.jpg",
+      "imageAlt": "SY 10초 채널 포스터 컷",
+      "faq": [
+        {
+          "q": "쇼츠는 몇 초가 가장 좋은가요?",
+          "a": "정답은 없지만 시작·전개·결과가 한 번에 끝나는 길이가 유리합니다. SY 10초는 10초를 기준으로 삼습니다. 결과를 보기까지 기다리는 시간이 짧을수록 끝까지 보는 비율이 높아지기 때문입니다."
+        },
+        {
+          "q": "무언어 영상은 검색에 불리하지 않나요?",
+          "a": "언어가 없으면 모든 언어권에서 같은 영상이 검색됩니다. 대신 제목·설명란·해시태그가 검색을 담당하도록 포맷 태그와 장소 태그를 고정해서 씁니다."
+        },
+        {
+          "q": "SY 10초는 언제 올라오나요?",
+          "a": "매일 08:00(KST)에 K-레이스가, 수요일과 토요일 23:00에 10s K-Lab 챌린지가 올라옵니다. 08:00 KST는 미국 동부 전날 18:00입니다."
+        }
+      ],
+      "featured": false,
+      "draft": false
+    },
+    {
+      "slug": "sy-business-decision-quiz",
+      "title": "결정의 순간을 퀴즈로 — SY 비즈니스 다큐와 「결정퀴즈」 활용법",
+      "navTitle": "SY 비즈니스 · 결정퀴즈",
+      "description": "기업사를 결정의 순간으로 다시 읽는 SY 비즈니스와, 같은 사례를 하루 3문제로 옮긴 결정퀴즈. 다섯 시리즈와 30문항 구성, 활용법을 정리했습니다.",
+      "excerpt": "결과가 아니라 결정을 보는 비즈니스 다큐. 다섯 시리즈의 구조와 10일 30문항 결정퀴즈를 회의·워크숍·기록에 쓰는 방법.",
+      "date": "2026-12-06",
+      "updated": "2026-12-06",
+      "category": "비즈니스",
+      "channel": {
+        "code": "CH 02",
+        "name": "SY 비즈니스",
+        "handle": "@SY비즈니스",
+        "url": "https://www.youtube.com/channel/UCq0125WdzNcMt5MdoaAu5gw",
+        "color": "var(--ch02)"
+      },
+      "tags": ["SY 비즈니스", "결정퀴즈", "비즈니스 다큐", "의사결정", "미니앱"],
+      "ogImage": "assets/ch02.jpg",
+      "image": "assets/ch02.jpg",
+      "imageAlt": "SY 비즈니스 채널 포스터 컷",
+      "faq": [
+        {
+          "q": "결정퀴즈는 무료인가요?",
+          "a": "네. 10일 30문항 전부 무료로 열려 있습니다. 로그인 없이 웹에서 바로 풀 수 있고, 기록은 사용하는 기기에 저장됩니다."
+        },
+        {
+          "q": "SY 비즈니스는 언제 방송하나요?",
+          "a": "평일 20:30(KST)에 본편, 20:45에 같은 사례를 45초로 재편집한 쇼츠가 올라옵니다. 미국 동부 시간으로는 06:30과 06:45입니다."
+        },
+        {
+          "q": "다큐의 수치는 어떻게 확인하나요?",
+          "a": "모든 수치와 연도는 출처 두 곳에서 교차 확인하고, 1차 사료가 없는 세부 항목은 방송과 글에서 제외합니다. 결정퀴즈의 각 문항에도 출처가 한 줄로 표시됩니다."
+        }
+      ],
+      "featured": false,
+      "draft": false
+    },
+    {
+      "slug": "sy-sleep-cinema-ai-music",
+      "title": "수면 콘텐츠와 체류시간 — SY 수면 시네마 & AI 음원 「별빛 시그널」 제작기",
+      "navTitle": "SY 수면 시네마 · AI 음원",
+      "description": "수면 콘텐츠는 조회수가 아니라 시청 지속시간으로 성과가 납니다. SY 수면 시네마의 일곱 편 편성과 AI 음원 제작 5단계, 유통 준비 상황을 정리했습니다.",
+      "excerpt": "매일 11:00 KST, 21:00 EST에 60분을 채우는 채널. 일곱 개의 한국의 밤과 AI 음원 「별빛 시그널」 제작 과정, 음원 권리 이야기.",
+      "date": "2026-12-06",
+      "updated": "2026-12-06",
+      "category": "수면 · 사운드",
+      "channel": {
+        "code": "CH 04",
+        "name": "SY 수면 시네마",
+        "handle": "@SYSleepCinema",
+        "url": "https://www.youtube.com/channel/UCQ9f4FIrpnQIwbxORzqhGrA",
+        "color": "var(--ch04)"
+      },
+      "tags": ["SY 수면 시네마", "수면 음악", "AI 음원", "별빛 시그널", "K-Sleep"],
+      "ogImage": "assets/ch04.jpg",
+      "image": "assets/ch04.jpg",
+      "imageAlt": "SY 수면 시네마 채널 포스터 컷",
+      "faq": [
+        {
+          "q": "SY 수면 시네마는 언제 올라오나요?",
+          "a": "매일 11:00(KST)에 60분 롱폼이 올라옵니다. 미국 동부 시간으로는 전날 21:00으로, 잠자리에 드는 시간대입니다."
+        },
+        {
+          "q": "AI로 만든 음원도 저작권이 있나요?",
+          "a": "생성 도구의 이용 약관에 따라 다릅니다. SY STUDIO는 가사와 곡 구조를 직접 설계하고, 도구의 상업적 이용 조건을 확인한 뒤 유통을 진행합니다. 유통이 시작되면 유튜브 Content ID 등록도 함께 진행합니다."
+        },
+        {
+          "q": "「별빛 시그널」은 어디서 들을 수 있나요?",
+          "a": "SY STUDIO 사이트의 음악 페이지(/music/)에서 가사 전문과 함께 바로 재생할 수 있습니다. 스트리밍 유통은 문의를 접수한 상태입니다."
+        }
+      ],
+      "featured": false,
+      "draft": false
+    }
+  ]
+}

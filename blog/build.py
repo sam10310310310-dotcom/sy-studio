@@ -266,10 +266,10 @@ def render_toc(items) -> str:
     return "\n".join(rows)
 
 
-def render_faq(faq):
+def render_faq(faq, title="자주 묻는 질문"):
     if not faq:
         return ""
-    parts = ['<h2 id="faq">자주 묻는 질문</h2>', '<div class="faq">']
+    parts = [f'<h2 id="faq">{esc(title)}</h2>', '<div class="faq">']
     for item in faq:
         parts.append(
             "<details><summary>{q}</summary><p>{a}</p></details>".format(
@@ -395,7 +395,7 @@ def build_post(site, post, posts):
 
     minutes = reading_minutes(body)
     toc = render_toc(toc_from(body))
-    faq = render_faq(post.get("faq", []))
+    faq = render_faq(post.get("faq", []), post.get("faqTitle", "자주 묻는 질문"))
     related = render_related(post, posts)
     tags = render_tags(post)
     side_ad = ad_block()

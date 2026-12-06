@@ -277,7 +277,8 @@
         }
       ],
       "featured": false,
-      "draft": false
+      "draft": false,
+      "faqTitle": "Frequently asked questions"
     }
   ]
 }

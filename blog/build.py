@@ -304,6 +304,18 @@ def build_post(site, post, posts):
     with open(body_path, encoding="utf-8") as fh:
         body = fh.read().strip()
 
+    # give every <h3> without an id a stable anchor so the sidebar TOC can link it
+    counter = [0]
+
+    def _add_h3_id(m):
+        tag, attrs, text = m.group(1), m.group(2), m.group(3)
+        if "id=" in attrs:
+            return m.group(0)
+        counter[0] += 1
+        return f'<{tag} id="sub-{counter[0]}"{attrs}>{text}</{tag}>'
+
+    body = re.sub(r"<(h3)([^>]*)>(.*?)</h3>", _add_h3_id, body, flags=re.S)
+
     url = f'{site["blogUrl"]}posts/{slug}.html'
     up = "../../"
     channel = post["channel"]
@@ -553,7 +565,7 @@ BLOG_INDEX_BODY = """<section class="page-hero">
   <div class="wrap">
     <div class="section-head">
       <h2>채널별로 보기</h2>
-      <p>네 개의 채널이 각각 다른 규칙으로 움직입니다</p>
+      <p>상영관 네 개와 글로벌 채널이 각각 다른 규칙으로 움직입니다</p>
     </div>
     <div class="link-cards">
       <a class="link-card" href="https://www.youtube.com/channel/UCTBbLW1uMu4uUW0E-PaZ9ng" target="_blank" rel="noopener">

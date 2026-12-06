@@ -53,6 +53,13 @@ const CHANNELS = {
     name: { ko: 'SY 中文', en: 'SY 中文' },
     handle: '@SYChineseStudio',
     url: 'https://www.youtube.com/channel/UCnB5sCWuPI7iW3n9XwZaVaw'
+  },
+  /* 연예 뉴스·스타 히스토리 — 2026-12-06 개설 */
+  ch09: {
+    code: 'CH 05',
+    name: { ko: 'SY 스타 아카이브', en: 'SY Star Archive' },
+    handle: '@SYStarArchive',
+    url: 'https://www.youtube.com/channel/UCAHJJUwmkrHCFYDC9Mv7dyQ'
   }
 };
 
@@ -159,7 +166,7 @@ const META = {
   },
   en: {
     title: 'SY STUDIO — Four screens. One studio.',
-    desc: 'SY STUDIO runs eight YouTube channels: four in Korean — a daily 18:00 lineup, weekday business documentaries, wordless 10-second shorts, Korean sleep cinema — and four global desks in English, Japanese, Hindi and Chinese.'
+    desc: 'SY STUDIO runs nine YouTube channels: five in Korean — a daily 18:00 lineup, weekday business documentaries, wordless 10-second shorts, Korean sleep cinema and a verified entertainment news and career-history archive — plus four global desks in English, Japanese, Hindi and Chinese.'
   }
 };
 

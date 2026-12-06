@@ -10,6 +10,60 @@
   },
   "posts": [
     {
+      "slug": "2026-12-year-end-money-checklist",
+      "title": "2026년 12월 연말 돈·세금·포인트 마감 총정리 — 12월 15·18·31일, 놓치면 1년 기다리는 것들",
+      "navTitle": "12월 연말 마감 체크리스트",
+      "description": "2026년 12월 15일 종합부동산세, 12월 18일 연말정산 미리보기, 12월 31일 연금저축·IRP·건강검진·스케일링·포인트까지. 날짜별로 확인한 공식 기준과 30분 체크리스트.",
+      "excerpt": "12월에 문을 닫는 돈과 혜택을 날짜 순으로 정리했습니다. 연금저축 900만원·148만 5천원, 건강검진 미수검 추가등록, 통신사 '횟수' 초기화까지 — 근거 자료와 함께.",
+      "date": "2026-12-07",
+      "updated": "2026-12-07",
+      "category": "생활·세테크",
+      "channel": {
+        "code": "LIFE",
+        "name": "SY STUDIO 라이프",
+        "handle": "@SYSTUDIO",
+        "url": "https://sam10310310310-dotcom.github.io/sy-studio/blog/",
+        "color": "var(--ch02)"
+      },
+      "tags": [
+        "연말정산",
+        "12월 마감",
+        "연금저축",
+        "IRP",
+        "건강검진",
+        "스케일링",
+        "포인트 소멸",
+        "종합부동산세"
+      ],
+      "ogImage": "assets/poster.jpg",
+      "image": "assets/now/song04-snow.jpg",
+      "imageAlt": "서울 첫눈 골목 — 12월 연말 정리",
+      "faq": [
+        {
+          "q": "12월 31일에 연금저축에 넣으면 당일 처리되나요?",
+          "a": "금융사별 입금 마감 시간이 다르고 연말에는 이체 지연도 생깁니다. 12월 29일까지 처리를 끝내는 편이 안전하며, 2027년 1월 납입분은 원칙적으로 2027년 귀속분이 됩니다."
+        },
+        {
+          "q": "건강검진을 못 받으면 과태료가 나오나요?",
+          "a": "지역가입자와 피부양자는 과태료가 없습니다. 과태료는 산업안전보건법에 근거해 직장가입자에게만 적용되며, 근로자 1차 5만원·사업주 1명당 1차 10만원부터 부과됩니다."
+        },
+        {
+          "q": "스케일링은 12월에 받고 1월에 또 받아도 되나요?",
+          "a": "됩니다. 급여 횟수는 1월 1일부터 12월 31일까지로 세기 때문에 12월과 다음 해 1월은 각각 다른 연도로 계산됩니다. 같은 해에 두 번 받으면 두 번째는 비급여입니다."
+        },
+        {
+          "q": "통신사 포인트를 12월 31일까지 다 써야 하나요?",
+          "a": "아닙니다. 통신 3사 모두 등급별 연간 할인 한도를 폐지했습니다. 12월 31일에 초기화되는 것은 영화·구독 같은 '연 ○회' 횟수형 혜택이고, 포인트는 SKT 60개월 등 자체 유효기간을 따릅니다."
+        },
+        {
+          "q": "연금저축 900만원을 넣으면 148만원을 다 돌려받나요?",
+          "a": "아닙니다. 세액공제는 낼 세금을 줄이는 제도라 남은 소득세가 공제액보다 적으면 그만큼만 줄어듭니다. 총급여가 낮거나 이미 공제를 많이 받은 해라면 결정세액을 먼저 확인하세요."
+        }
+      ],
+      "featured": true,
+      "draft": false
+    },
+    {
       "slug": "sy-cinema-byeolbit-signal",
       "title": "SY 시네마 — AI 시네마틱 유튜브 스튜디오와 「별빛 시그널」 프로젝트",
       "navTitle": "SY 시네마 · 별빛 시그널",
@@ -176,6 +230,50 @@
         {
           "q": "「별빛 시그널」은 어디서 들을 수 있나요?",
           "a": "SY STUDIO 사이트의 음악 페이지(/music/)에서 가사 전문과 함께 바로 재생할 수 있습니다. 스트리밍 유통은 문의를 접수한 상태입니다."
+        }
+      ],
+      "featured": false,
+      "draft": false
+    },
+    {
+      "slug": "2026-year-end-money-deadlines-korea-en",
+      "title": "Year-End Money Deadlines in Korea 2026: Tax, Health Checkups and Points Before December 31",
+      "navTitle": "Korea year-end deadlines 2026",
+      "description": "A dated guide to Korea's December 2026 money deadlines: comprehensive real estate tax by Dec 15, the year-end tax settlement preview by Dec 18, pension and IRP contributions, national health checkup and dental scaling by Dec 31 — and what actually resets on January 1.",
+      "excerpt": "What closes in Korea before 31 December 2026, in date order: property tax, the tax settlement preview, pension credits worth up to 1.485m won, the national health checkup, dental scaling, and the telecom 'count' that really resets.",
+      "date": "2026-12-07",
+      "updated": "2026-12-07",
+      "category": "Money · Tax",
+      "channel": {
+        "code": "LIFE",
+        "name": "SY STUDIO 라이프",
+        "handle": "@SYSTUDIO",
+        "url": "https://sam10310310310-dotcom.github.io/sy-studio/blog/",
+        "color": "var(--ch02)"
+      },
+      "tags": [
+        "Korea tax",
+        "year-end settlement",
+        "pension IRP",
+        "health checkup",
+        "Seoul expat",
+        "personal finance Korea"
+      ],
+      "ogImage": "assets/poster.jpg",
+      "image": "assets/now/song04-snow.jpg",
+      "imageAlt": "First snow in a Seoul alley — year-end money checklist",
+      "faq": [
+        {
+          "q": "What is the deadline for the Korean year-end tax settlement preview in 2026?",
+          "a": "The Hometax preview runs from 28 October to 18 December 2026. After that the screen closes and the real deduction data is published through the simplified statement service in January 2027."
+        },
+        {
+          "q": "How much can I claim with a Korean pension savings account and IRP?",
+          "a": "Up to 6 million won a year in a pension savings account, or 9 million won combined with an IRP. The credit is 16.5% (including local tax) for salaries up to 55 million won and 13.2% above that, worth at most 1,485,000 won."
+        },
+        {
+          "q": "Do Korean telecom membership points expire on December 31?",
+          "a": "No. All three carriers abolished annual point caps. What resets is the count-based perks such as free cinema tickets and monthly VIP choices, limited to one use per month."
         }
       ],
       "featured": false,

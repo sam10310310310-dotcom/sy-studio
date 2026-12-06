@@ -67,6 +67,13 @@ const CHANNELS = {
     name: { ko: 'SY 패션 아카이브', en: 'SY Fashion Archive' },
     handle: '@SYFashionArchive',
     url: 'https://www.youtube.com/channel/UCX1aumPhk2g0umAz_gKI4hw'
+  },
+  /* 글로벌 5 — K-컬처 영어 롱폼 — 2026-12-07 개설 */
+  ch11: {
+    code: 'G5',
+    name: { ko: 'SEOUL SIGNAL', en: 'SEOUL SIGNAL' },
+    handle: '@TheSeoulSignal',
+    url: 'https://www.youtube.com/channel/UCwonGLZOxJJCNRyNk49VcTQ'
   }
 };
 

@@ -769,6 +769,12 @@ html[lang="en"] .poster-en{display:none}
 }
 .soon-badge--live i{width:5px;height:5px;border-radius:50%;background:#57D68A;box-shadow:0 0 8px rgba(87,214,138,.9)}
 .soon-gate--live{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+/* SEOUL SIGNAL — 글로벌 5번째, 롱폼 신설 카드 */
+.soon--new{grid-column:1/-1;border:1px solid rgba(214,186,130,.42);background:linear-gradient(110deg,rgba(214,186,130,.10),rgba(255,255,255,.015) 62%)}
+.soon--new h4{font-size:clamp(18px,2.2vw,24px);letter-spacing:.04em}
+.soon-badge--new{display:inline-flex;align-items:center;gap:6px;color:#F0D9A8;border-color:rgba(240,217,168,.5)}
+.soon--new .soon-desc{max-width:74ch;line-height:1.75}
+
 .soon-handle{color:var(--gold-2);font-family:var(--sans);letter-spacing:.03em}
 .soon-cta{color:var(--gold-2);letter-spacing:.04em;transition:color .2s}
 .soon--live:hover .soon-cta{color:var(--gold-bright)}

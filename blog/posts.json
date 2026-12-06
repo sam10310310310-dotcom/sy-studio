@@ -25,8 +25,14 @@
         "url": "https://www.youtube.com/channel/UCTBbLW1uMu4uUW0E-PaZ9ng",
         "color": "var(--ch01)"
       },
-      "tags": ["SY 시네마", "별빛 시그널", "AI 영상 제작", "유튜브 채널 운영", "시네마틱"],
-      "ogImage": "assets/ch01.jpg",
+      "tags": [
+        "SY 시네마",
+        "별빛 시그널",
+        "AI 영상 제작",
+        "유튜브 채널 운영",
+        "시네마틱"
+      ],
+      "ogImage": "assets/poster.jpg",
       "image": "assets/ch01.jpg",
       "imageAlt": "SY 시네마 채널 포스터 컷",
       "faq": [
@@ -62,8 +68,14 @@
         "url": "https://www.youtube.com/channel/UCr8BV7o6IZ-FdIN7EZlhkbQ",
         "color": "var(--ch03)"
       },
-      "tags": ["유튜브 쇼츠", "SY 10초", "K-레이스", "숏폼 전략", "오방색"],
-      "ogImage": "assets/ch03.jpg",
+      "tags": [
+        "유튜브 쇼츠",
+        "SY 10초",
+        "K-레이스",
+        "숏폼 전략",
+        "오방색"
+      ],
+      "ogImage": "assets/poster.jpg",
       "image": "assets/ch03.jpg",
       "imageAlt": "SY 10초 채널 포스터 컷",
       "faq": [
@@ -99,8 +111,14 @@
         "url": "https://www.youtube.com/channel/UCq0125WdzNcMt5MdoaAu5gw",
         "color": "var(--ch02)"
       },
-      "tags": ["SY 비즈니스", "결정퀴즈", "비즈니스 다큐", "의사결정", "미니앱"],
-      "ogImage": "assets/ch02.jpg",
+      "tags": [
+        "SY 비즈니스",
+        "결정퀴즈",
+        "비즈니스 다큐",
+        "의사결정",
+        "미니앱"
+      ],
+      "ogImage": "assets/poster.jpg",
       "image": "assets/ch02.jpg",
       "imageAlt": "SY 비즈니스 채널 포스터 컷",
       "faq": [
@@ -136,8 +154,14 @@
         "url": "https://www.youtube.com/channel/UCQ9f4FIrpnQIwbxORzqhGrA",
         "color": "var(--ch04)"
       },
-      "tags": ["SY 수면 시네마", "수면 음악", "AI 음원", "별빛 시그널", "K-Sleep"],
-      "ogImage": "assets/ch04.jpg",
+      "tags": [
+        "SY 수면 시네마",
+        "수면 음악",
+        "AI 음원",
+        "별빛 시그널",
+        "K-Sleep"
+      ],
+      "ogImage": "assets/poster.jpg",
       "image": "assets/ch04.jpg",
       "imageAlt": "SY 수면 시네마 채널 포스터 컷",
       "faq": [

@@ -1205,12 +1205,12 @@ a.blk:hover,a.blk:focus-visible{
   .hero-visual figcaption span:last-child{text-align:left}
   .sched-wrap{padding:6px}
   .sched{border-spacing:5px}
-  .sched tbody th{width:76px;padding:8px 6px;background:#0c0e13}
-  .sched tbody th .t{font-size:14px}
-  .sched tbody th .tz{font-size:8.5px;letter-spacing:0}
-  .sched thead th.sched-corner{width:76px}
+  .sched tbody th{width:88px;padding:8px;background:#0c0e13}
+  .sched tbody th .t{font-size:13px}
+  .sched tbody th .tz{font-size:8px;letter-spacing:0;white-space:normal;line-height:1.25}
+  .sched thead th.sched-corner{width:88px}
   .blk{min-height:74px;padding:9px}
   .blk-name{font-size:12px}
   .blk-sub{display:none}
-  .sched{min-width:760px}
+  .sched{min-width:800px}
 }

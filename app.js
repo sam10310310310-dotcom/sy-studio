@@ -28,6 +28,31 @@ const CHANNELS = {
     name: { ko: 'SY 수면 시네마', en: 'SY Sleep Cinema' },
     handle: '@SYSleepCinema',
     url: 'https://www.youtube.com/channel/UCQ9f4FIrpnQIwbxORzqhGrA'
+  },
+  /* 글로벌 4채널 — 2026-12-06 개설 */
+  ch05: {
+    code: 'G1',
+    name: { ko: 'SY Black Ledger US', en: 'SY Black Ledger US' },
+    handle: '@SYBlackLedger',
+    url: 'https://www.youtube.com/channel/UCnXv6MMzFD54a2e-5BjVpHA'
+  },
+  ch06: {
+    code: 'G2',
+    name: { ko: 'SY Japan', en: 'SY Japan' },
+    handle: '@SYJapanStudio',
+    url: 'https://www.youtube.com/channel/UC2LXcavZW7vAOQSCPc4pgFA'
+  },
+  ch07: {
+    code: 'G3',
+    name: { ko: 'SY Hindi', en: 'SY Hindi' },
+    handle: '@SYHindiStudio',
+    url: 'https://www.youtube.com/channel/UC0JsOY3ZYj4BHMAUMoRJsOg'
+  },
+  ch08: {
+    code: 'G4',
+    name: { ko: 'SY 中文', en: 'SY 中文' },
+    handle: '@SYChineseStudio',
+    url: 'https://www.youtube.com/channel/UCnB5sCWuPI7iW3n9XwZaVaw'
   }
 };
 
@@ -130,11 +155,11 @@ const SCHEDULE = [
 const META = {
   ko: {
     title: 'SY STUDIO — 네 개의 상영관, 하나의 방송국',
-    desc: 'SY STUDIO는 네 개의 유튜브 채널을 운영하는 방송국입니다. 매일 18:00 편성표, 평일 20:30 비즈니스 다큐, 무언어 10초, 한국의 밤을 담은 수면 시네마.'
+    desc: 'SY STUDIO는 한국어 4채널과 글로벌 4채널(미국·일본·인도·중화권)을 운영하는 방송국입니다. 매일 18:00 편성표, 평일 20:30 비즈니스 다큐, 무언어 10초, 한국의 밤을 담은 수면 시네마.'
   },
   en: {
     title: 'SY STUDIO — Four screens. One studio.',
-    desc: 'SY STUDIO runs four YouTube channels: a daily 18:00 lineup, weekday business documentaries, wordless 10-second shorts, and Korean sleep cinema.'
+    desc: 'SY STUDIO runs eight YouTube channels: four in Korean — a daily 18:00 lineup, weekday business documentaries, wordless 10-second shorts, Korean sleep cinema — and four global desks in English, Japanese, Hindi and Chinese.'
   }
 };
 

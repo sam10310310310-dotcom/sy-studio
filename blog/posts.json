@@ -119,6 +119,107 @@
       "draft": false
     },
     {
+      "slug": "2026-year-end-money-deadlines-korea-en",
+      "title": "Year-End Money Deadlines in Korea 2026: Tax, Health Checkups and Points Before December 31",
+      "navTitle": "Korea year-end deadlines 2026",
+      "description": "A dated guide to Korea's December 2026 money deadlines: comprehensive real estate tax by Dec 15, the year-end tax settlement preview by Dec 18, pension and IRP contributions, national health checkup and dental scaling by Dec 31 — and what actually resets on January 1.",
+      "excerpt": "What closes in Korea before 31 December 2026, in date order: property tax, the tax settlement preview, pension credits worth up to 1.485m won, the national health checkup, dental scaling, and the telecom 'count' that really resets.",
+      "date": "2026-12-07",
+      "updated": "2026-12-07",
+      "category": "Money · Tax",
+      "channel": {
+        "code": "LIFE",
+        "name": "SY STUDIO 라이프",
+        "handle": "@SYSTUDIO",
+        "url": "https://sam10310310310-dotcom.github.io/sy-studio/blog/",
+        "color": "var(--ch02)"
+      },
+      "tags": [
+        "Korea tax",
+        "year-end settlement",
+        "pension IRP",
+        "health checkup",
+        "Seoul expat",
+        "personal finance Korea"
+      ],
+      "ogImage": "assets/poster.jpg",
+      "image": "assets/now/song04-snow.jpg",
+      "imageAlt": "First snow in a Seoul alley — year-end money checklist",
+      "faq": [
+        {
+          "q": "What is the deadline for the Korean year-end tax settlement preview in 2026?",
+          "a": "The Hometax preview runs from 28 October to 18 December 2026. After that the screen closes and the real deduction data is published through the simplified statement service in January 2027."
+        },
+        {
+          "q": "How much can I claim with a Korean pension savings account and IRP?",
+          "a": "Up to 6 million won a year in a pension savings account, or 9 million won combined with an IRP. The credit is 16.5% (including local tax) for salaries up to 55 million won and 13.2% above that, worth at most 1,485,000 won."
+        },
+        {
+          "q": "Do Korean telecom membership points expire on December 31?",
+          "a": "No. All three carriers abolished annual point caps. What resets is the count-based perks such as free cinema tickets and monthly VIP choices, limited to one use per month."
+        }
+      ],
+      "featured": false,
+      "draft": false,
+      "faqTitle": "Frequently asked questions"
+    },
+    {
+      "slug": "nokia-2011-why-it-fell",
+      "title": "노키아는 왜 4년 만에 무너졌나 — 2007년 점유율 49.4%에서 2013년 매각까지",
+      "navTitle": "노키아는 왜 4년 만에 무너졌나",
+      "description": "2007년 스마트폰 점유율 49.4%였던 노키아가 2013년 기기·서비스 사업을 54억 4천만 유로에 넘기기까지. Gartner 점유율, 엘롭의 「불타는 플랫폼」 메모, 연차보고서 수치로 결정의 순간을 따라갑니다.",
+      "excerpt": "2007년 스마트폰 절반이 노키아였습니다. 4년 뒤 그 절반은 사라졌습니다. 아이폰이 바꾼 것은 화면이 아니라 경쟁의 단위였고, 노키아가 늦게 내린 결정은 회사의 존재를 걸어야 하는 결정이 되어 있었습니다.",
+      "date": "2026-12-07",
+      "updated": "2026-12-07",
+      "category": "비즈니스",
+      "channel": {
+        "code": "CH 02",
+        "name": "SY 비즈니스",
+        "handle": "@SY비즈니스",
+        "url": "https://www.youtube.com/channel/UCq0125WdzNcMt5MdoaAu5gw",
+        "color": "var(--ch02)"
+      },
+      "tags": [
+        "노키아",
+        "NOKIA",
+        "결정의순간",
+        "스마트폰역사",
+        "엘롭",
+        "불타는플랫폼",
+        "심비안",
+        "윈도우폰",
+        "기업다큐"
+      ],
+      "ogImage": "assets/ch02.jpg",
+      "image": "assets/now/ch02-nokia.jpg",
+      "imageAlt": "노키아 2011 — 2007년 점유율 49.4%에서 2013년 매각까지",
+      "faq": [
+        {
+          "q": "노키아는 왜 무너졌나요?",
+          "a": "2007년 노키아는 세계 스마트폰의 49.4%를 팔았지만, 그때부터 2011년까지 플랫폼 전환 결정을 4년 미뤘습니다. 그 사이 경쟁의 단위가 기기에서 앱 생태계로 바뀌었고, 2011년 2월 윈도우 폰을 선택한 뒤 1년 만에 스마트폰 1위, 2년 만에 전체 휴대폰 1위를 내줬습니다. 2013년 9월 기기·서비스 사업을 마이크로소프트에 매각했습니다."
+        },
+        {
+          "q": "노키아의 2007년 점유율은 얼마였나요?",
+          "a": "스마트폰 판매 1억 2,231만 대 가운데 6,046만 대로 49.4%(4분기 50.9%)였습니다. 전체 휴대폰 기준으로는 11억 5,284만 대 중 4억 3,545만 대, 37.8%(4분기 40.4%)입니다. 출처는 Gartner의 2008·2009년 발표 자료입니다."
+        },
+        {
+          "q": "'불타는 플랫폼' 메모는 실제 문서였나요?",
+          "a": "실제 문서입니다. 스티븐 엘롭이 2011년 2월 8일 직원들에게 보낸 약 1,300단어 분량의 내부 메모로, 다음 날 외부에 유출됐고 노키아 내부 시스템에 게시된 것이 확인됐습니다. 사흘 뒤인 2월 11일 노키아는 심비안 대신 윈도우 폰을 주 플랫폼으로 삼겠다고 발표했습니다."
+        },
+        {
+          "q": "마이크로소프트는 노키아를 얼마에 인수했나요?",
+          "a": "기기·서비스 사업 37억 9,000만 유로와 특허 라이선스 16억 5,000만 유로를 합쳐 54억 4,000만 유로(전액 현금)입니다. 2013년 9월 3일 발표하고 2014년 4월 25일 거래를 완료했으며, 약 2만 5,000명의 직원이 마이크로소프트로 옮겼습니다."
+        },
+        {
+          "q": "노키아는 지금도 회사로 남아 있나요?",
+          "a": "네. 2014년 판 것은 휴대폰(기기·서비스) 사업이고, 통신장비 사업과 특허 라이선스 사업은 노키아에 남았습니다. 노키아 브랜드는 이후 라이선스 계약으로 다른 회사의 휴대폰에 쓰였습니다."
+        }
+      ],
+      "featured": true,
+      "draft": false,
+      "video": ""
+    },
+    {
       "slug": "sy-cinema-byeolbit-signal",
       "title": "SY 시네마 — AI 시네마틱 유튜브 스튜디오와 「별빛 시그널」 프로젝트",
       "navTitle": "SY 시네마 · 별빛 시그널",
@@ -289,51 +390,6 @@
       ],
       "featured": false,
       "draft": false
-    },
-    {
-      "slug": "2026-year-end-money-deadlines-korea-en",
-      "title": "Year-End Money Deadlines in Korea 2026: Tax, Health Checkups and Points Before December 31",
-      "navTitle": "Korea year-end deadlines 2026",
-      "description": "A dated guide to Korea's December 2026 money deadlines: comprehensive real estate tax by Dec 15, the year-end tax settlement preview by Dec 18, pension and IRP contributions, national health checkup and dental scaling by Dec 31 — and what actually resets on January 1.",
-      "excerpt": "What closes in Korea before 31 December 2026, in date order: property tax, the tax settlement preview, pension credits worth up to 1.485m won, the national health checkup, dental scaling, and the telecom 'count' that really resets.",
-      "date": "2026-12-07",
-      "updated": "2026-12-07",
-      "category": "Money · Tax",
-      "channel": {
-        "code": "LIFE",
-        "name": "SY STUDIO 라이프",
-        "handle": "@SYSTUDIO",
-        "url": "https://sam10310310310-dotcom.github.io/sy-studio/blog/",
-        "color": "var(--ch02)"
-      },
-      "tags": [
-        "Korea tax",
-        "year-end settlement",
-        "pension IRP",
-        "health checkup",
-        "Seoul expat",
-        "personal finance Korea"
-      ],
-      "ogImage": "assets/poster.jpg",
-      "image": "assets/now/song04-snow.jpg",
-      "imageAlt": "First snow in a Seoul alley — year-end money checklist",
-      "faq": [
-        {
-          "q": "What is the deadline for the Korean year-end tax settlement preview in 2026?",
-          "a": "The Hometax preview runs from 28 October to 18 December 2026. After that the screen closes and the real deduction data is published through the simplified statement service in January 2027."
-        },
-        {
-          "q": "How much can I claim with a Korean pension savings account and IRP?",
-          "a": "Up to 6 million won a year in a pension savings account, or 9 million won combined with an IRP. The credit is 16.5% (including local tax) for salaries up to 55 million won and 13.2% above that, worth at most 1,485,000 won."
-        },
-        {
-          "q": "Do Korean telecom membership points expire on December 31?",
-          "a": "No. All three carriers abolished annual point caps. What resets is the count-based perks such as free cinema tickets and monthly VIP choices, limited to one use per month."
-        }
-      ],
-      "featured": false,
-      "draft": false,
-      "faqTitle": "Frequently asked questions"
     }
   ]
 }

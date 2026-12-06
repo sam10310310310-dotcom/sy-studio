@@ -304,7 +304,7 @@ def build_post(site, post, posts):
     with open(body_path, encoding="utf-8") as fh:
         body = fh.read().strip()
 
-    url = f'{site["blogUrl"]}{slug}.html'
+    url = f'{site["blogUrl"]}posts/{slug}.html'
     up = "../../"
     channel = post["channel"]
     title_tag = f'{post["title"]} | SY STUDIO 블로그'
@@ -486,7 +486,7 @@ def build_index(site, posts):
         "publisher": {"@type": "Organization", "name": "SY STUDIO", "url": site["url"]},
         "blogPost": [
             {"@type": "BlogPosting", "headline": p["title"],
-             "url": f'{url}{p["slug"]}.html',
+             "url": f'{url}posts/{p["slug"]}.html',
              "datePublished": korean_datetime(p["date"]),
              "description": p["description"]}
             for p in live
@@ -602,7 +602,7 @@ def build_feed(site, posts):
     live = published(posts)
     items = []
     for p in live:
-        link = f'{site["blogUrl"]}{p["slug"]}.html'
+        link = f'{site["blogUrl"]}posts/{p["slug"]}.html'
         items.append(f"""    <item>
       <title>{esc(p['title'])}</title>
       <link>{link}</link>
@@ -649,7 +649,7 @@ def build_sitemap(site, posts):
     add(f"{base}/contact.html", today, "monthly", "0.4")
     add(f"{base}/privacy.html", today, "yearly", "0.3")
     for p in published(posts):
-        add(f"{base}/blog/{p['slug']}.html", p.get("updated", p["date"]), "monthly", "0.8")
+        add(f"{base}/blog/posts/{p['slug']}.html", p.get("updated", p["date"]), "monthly", "0.8")
 
     xml = """<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">

@@ -43,7 +43,7 @@ python3 blog/build.py
 git add -A && git commit -m "blog: <제목>" && git push
 ```
 
-발행 후 1~2분 안에 `https://sam10310310310-dotcom.github.io/sy-studio/blog/<slug>.html` 이
+발행 후 1~2분 안에 `https://sam10310310310-dotcom.github.io/sy-studio/blog/posts/<slug>.html` 이
 HTTP 200으로 열리는지 확인합니다.
 
 ## 글 본문에서 쓸 수 있는 클래스

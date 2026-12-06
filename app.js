@@ -27,7 +27,7 @@ const CHANNELS = {
     code: 'CH 04',
     name: { ko: 'SY 수면 시네마', en: 'SY Sleep Cinema' },
     handle: '@SYSleepCinema',
-    url: 'https://www.youtube.com/channel/UCQ9f4FIrpnQIwbxOrzqhGrA'
+    url: 'https://www.youtube.com/channel/UCQ9f4FIrpnQIwbxORzqhGrA'
   }
 };
 

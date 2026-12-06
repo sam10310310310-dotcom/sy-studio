@@ -13,7 +13,7 @@ SY STUDIO의 공식 웹사이트입니다. GitHub Pages로 배포되며, 별도 
 | CH 01 | SY 시네마 | @SY시네마 | 매일 18:00 | https://www.youtube.com/channel/UCTBbLW1uMu4uUW0E-PaZ9ng |
 | CH 02 | SY 비즈니스 | @SY비즈니스 | 평일 20:30 본편 · 20:45 쇼츠 | https://www.youtube.com/channel/UCq0125WdzNcMt5MdoaAu5gw |
 | CH 03 | SY 10초 | @SY10seconds | 매일 08:00 · 수·토 23:00 | https://www.youtube.com/channel/UCr8BV7o6IZ-FdIN7EZlhkbQ |
-| CH 04 | SY 수면 시네마 | @SYSleepCinema | 매일 11:00 (= 21:00 EST) | https://www.youtube.com/channel/UCQ9f4FIrpnQIwbxOrzqhGrA |
+| CH 04 | SY 수면 시네마 | @SYSleepCinema | 매일 11:00 (= 21:00 EST) | https://www.youtube.com/channel/UCQ9f4FIrpnQIwbxORzqhGrA |
 
 ## 파일
 

@@ -242,9 +242,10 @@ ul{margin:0;padding:0;list-style:none}
   margin-top:22px;
   font-family:var(--display);
   font-weight:700;
-  font-size:clamp(42px,6.2vw,80px);
-  line-height:1.08;
+  font-size:clamp(40px,5.6vw,72px);
+  line-height:1.1;
   letter-spacing:-.01em;
+  word-break:keep-all;
   background:linear-gradient(178deg,#F7E9C6 8%,#E0BE76 48%,#B98F35 96%);
   -webkit-background-clip:text;
   background-clip:text;
@@ -410,6 +411,7 @@ ul{margin:0;padding:0;list-style:none}
   line-height:1.25;
   letter-spacing:-.015em;
   color:#F3EFE6;
+  word-break:keep-all;
   text-wrap:balance;
 }
 .h2-sub{
@@ -524,6 +526,7 @@ ul{margin:0;padding:0;list-style:none}
   font-weight:700;
   line-height:1.3;
   color:#F4F0E7;
+  word-break:keep-all;
 }
 .poster-en{
   font-size:9.5px;
@@ -890,6 +893,8 @@ a.blk:hover,a.blk:focus-visible{
   letter-spacing:.02em;
   line-height:1.2;
   color:#F4EFE3;
+  min-height:2.4em;
+  word-break:keep-all;
 }
 .principle-sub{
   margin-top:8px;
@@ -1021,6 +1026,7 @@ a.blk:hover,a.blk:focus-visible{
   white-space:nowrap;
 }
 .gate-table thead th:nth-child(2){color:#B9D8CC}
+.gate-table th:first-child{width:24%}
 .gate-table tbody th{
   padding:14px;
   text-align:left;

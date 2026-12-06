@@ -60,6 +60,13 @@ const CHANNELS = {
     name: { ko: 'SY 스타 아카이브', en: 'SY Star Archive' },
     handle: '@SYStarArchive',
     url: 'https://www.youtube.com/channel/UCAHJJUwmkrHCFYDC9Mv7dyQ'
+  },
+  /* 글로벌 패션 브랜드 기업사 — 2026-12-06 개설 */
+  ch10: {
+    code: 'CH 06',
+    name: { ko: 'SY 패션 아카이브', en: 'SY Fashion Archive' },
+    handle: '@SYFashionArchive',
+    url: 'https://www.youtube.com/channel/UCX1aumPhk2g0umAz_gKI4hw'
   }
 };
 

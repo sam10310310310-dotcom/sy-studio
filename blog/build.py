@@ -139,7 +139,7 @@ HEAD = """<!DOCTYPE html>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Noto+Serif+KR:wght@400;600;700&family=Inter:wght@400;500;600&display=swap">
-<link rel="stylesheet" href="{{UP}}content.css?v=20261206a">
+<link rel="stylesheet" href="{{UP}}content.css?v=20261207a">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client={{CLIENT}}" crossorigin="anonymous"></script>
 {{JSONLD}}
 </head>
@@ -291,6 +291,24 @@ def render_related(current, posts):
     return "\n".join(rows)
 
 
+QUIZ_URL = "https://sam10310310310-dotcom.github.io/sy-studio/quiz/"
+
+
+def render_quiz_line(post, up="../"):
+    """One line at the foot of an article that leads into 결정퀴즈.
+
+    Korean articles only: the quiz is written in Korean, so the English
+    edition (slug ending in -en) gets nothing to click into.
+    """
+    if post["slug"].endswith("-en"):
+        return ""
+    return (
+        '<aside class="quiz-line"><span class="k">오늘의 결정</span>'
+        f'<p>여기까지 읽었다면 판단 한번 — 실제 기업의 결정을 하루 3문제로 내 선택과 비교하는 '
+        f'<a href="{up}quiz/">결정퀴즈</a> (10일 30문항, 해설·출처 포함, 무료).</p></aside>'
+    )
+
+
 def render_tags(post):
     if not post.get("tags"):
         return ""
@@ -398,6 +416,7 @@ def build_post(site, post, posts):
     faq = render_faq(post.get("faq", []), post.get("faqTitle", "자주 묻는 질문"))
     related = render_related(post, posts)
     tags = render_tags(post)
+    quiz_line = render_quiz_line(post, up)
     side_ad = ad_block()
 
     sidebar_promo = ""
@@ -425,12 +444,16 @@ def build_post(site, post, posts):
         "TOC": toc,
         "RELATED": related,
         "TAGS": tags,
+        "QUIZ_LINE": quiz_line,
         "AD_TOP": ad_block(),
         "SIDEBAR_PROMO": sidebar_promo,
         "NAVTITLE": esc(post.get("navTitle") or post["title"]),
     })
 
     page = render(HEAD, values) + render(POST_BODY, values) + render(FOOTER, values)
+    if not quiz_line:  # English edition: no quiz line, no blank gap either
+        page = page.replace('\n\n        \n\n        <div class="author-box">',
+                            '\n\n        <div class="author-box">')
     out_path = os.path.join(POSTS_DIR, f"{slug}.html")
     with open(out_path, "w", encoding="utf-8") as fh:
         fh.write(page)
@@ -462,6 +485,8 @@ POST_BODY = """<div class="wrap">
         {{FAQ}}
 
         {{TAGS}}
+
+        {{QUIZ_LINE}}
 
         <div class="author-box">
           <span class="mark" aria-hidden="true">SY</span>

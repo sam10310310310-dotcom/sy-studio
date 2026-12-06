@@ -5,10 +5,11 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <title>결정퀴즈 — 하루 3문제, 10일 30문항 비즈니스 결정 퀴즈 | SY STUDIO</title>
-<meta name="description" content="창업자의 결정부터 틀린 결정까지, 실제 기업 사례를 하루 3문제로 푸는 결정퀴즈. 10일 30문항, 해설·실제 결과·출처 포함, 전부 무료.">
+<meta name="description" content="창업자의 결정부터 틀린 결정까지, 실제 기업 사례를 하루 3문제로 푸는 결정퀴즈. 10일 30문항, 해설·실제 결과·출처 포함, 전부 무료. 설치 없이 웹에서 바로 풀 수 있습니다.">
 <link rel="canonical" href="https://sam10310310310-dotcom.github.io/sy-studio/quiz/">
 <meta name="robots" content="index,follow">
 <meta name="google-adsense-account" content="ca-pub-1526933786067611">
+<meta name="theme-color" content="#F2F4F6">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SY STUDIO">
 <meta property="og:locale" content="ko_KR">
@@ -17,7 +18,10 @@
 <meta property="og:url" content="https://sam10310310310-dotcom.github.io/sy-studio/quiz/">
 <meta property="og:image" content="https://sam10310310310-dotcom.github.io/sy-studio/assets/ch02.jpg">
 <meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="결정퀴즈 — 하루 3문제, 10일 30문항">
+<meta name="twitter:description" content="실제 기업 사례를 하루 3문제로 푸는 결정퀴즈. 해설·실제 결과·출처 포함, 전부 무료.">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-1526933786067611" crossorigin="anonymous"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"결정퀴즈","url":"https://sam10310310310-dotcom.github.io/sy-studio/quiz/","applicationCategory":"GameApplication","operatingSystem":"Web","inLanguage":"ko-KR","offers":{"@type":"Offer","price":"0","priceCurrency":"KRW"},"description":"실제 기업의 결정을 하루 3문제로 풀고 내 선택과 비교하는 퀴즈. 10일 30문항, 해설·출처 포함.","publisher":{"@type":"Organization","name":"SY STUDIO","url":"https://sam10310310310-dotcom.github.io/sy-studio/"}}</script>
 <style>
   :root{
     --bg:#F2F4F6; --surface:#FFFFFF; --surface-2:#F7F8FA; --surface-3:#EEF1F4;
@@ -288,6 +292,26 @@
   .dot.ok{background:var(--blue); border-color:var(--blue);}
   .dot.no{background:var(--bad-weak); border-color:var(--bad);}
 
+
+  /* 진입 허브 (웹 전용) */
+  .entry{display:flex; flex-direction:column; margin:2px 0 12px;}
+  .entry-row{
+    display:flex; flex-direction:column; gap:2px; padding:11px 0;
+    border-bottom:1px solid var(--line); text-decoration:none; color:var(--ink);
+  }
+  .entry-row:last-child{border-bottom:0; padding-bottom:2px;}
+  .entry-row:first-child{padding-top:2px;}
+  .entry-row .er-k{font-size:14.5px; font-weight:700; letter-spacing:-0.02em; line-height:1.4;}
+  .entry-row .er-s{font-size:12.5px; color:var(--ink-2); line-height:1.45; letter-spacing:-0.01em;}
+  .entry-row.link .er-k{color:var(--blue-ink);}
+  .entry-row.link:active{opacity:.7;}
+  .entry-row.dim .er-k, .entry-row.dim .er-s{color:var(--ink-3);}
+  .entry-url{
+    font-family:"JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+    font-size:11.5px; color:var(--ink-3); margin:0 0 12px; word-break:break-all;
+    user-select:text; -webkit-user-select:text;
+  }
+
   /* tabbar */
   .tabbar{
     position:fixed; left:0; right:0; bottom:0; z-index:20;
@@ -319,14 +343,49 @@
   .sheet-box img{width:100%; border-radius:16px; box-shadow:0 18px 50px rgba(0,0,0,.35);}
   .sheet-box p{margin:2px 0 0; color:#fff; font-size:12.5px; text-align:center; opacity:.85;}
   .sheet-box button{width:100%; height:48px; border:0; border-radius:14px; background:rgba(255,255,255,.16); color:#fff; font-family:inherit; font-size:15px; font-weight:700; cursor:pointer;}
+
+  /* 공유 문구 시트 */
+  .tx-hint{margin:0 0 2px; color:#fff; font-size:13px; font-weight:600; text-align:center; opacity:.92; line-height:1.5;}
+  .tx-box{
+    width:100%; max-height:52vh; overflow:auto; background:var(--surface); color:var(--ink);
+    border-radius:16px; padding:16px 18px; font-size:13px; line-height:1.62; white-space:pre-wrap;
+    letter-spacing:-0.01em; text-align:left; user-select:text; -webkit-user-select:text;
+    box-shadow:0 18px 50px rgba(0,0,0,.35); word-break:keep-all;
+  }
+
+  /* toast */
+  .toast{
+    position:fixed; left:50%; bottom:calc(104px + env(safe-area-inset-bottom)); z-index:80;
+    transform:translate(-50%, 12px); max-width:86%; padding:12px 18px; border-radius:16px;
+    background:rgba(25,31,40,.95); color:#fff; font-size:13.5px; font-weight:600; line-height:1.45;
+    letter-spacing:-0.01em; text-align:center; opacity:0; pointer-events:none;
+    transition:opacity .18s ease, transform .18s ease; word-break:keep-all;
+  }
+  .toast.on{opacity:1; transform:translate(-50%, 0);}
+
+  /* next set */
+  .nextcard{border:1.5px dashed var(--blue-line); background:var(--blue-weak); box-shadow:none;}
+  .nextcard .nx-top{display:flex; align-items:center; gap:8px; margin:0 0 10px;}
+  .nextcard .pill{background:var(--blue); color:#fff;}
+  .nextcard .nx-theme{margin:0 0 4px; font-size:20px; font-weight:800; letter-spacing:-0.03em; line-height:1.35; word-break:keep-all;}
+  .nextcard .nx-sub{margin:0 0 16px; font-size:13.5px; color:var(--blue-ink); line-height:1.55; word-break:keep-all;}
+  .nextcard .nx-note{margin:12px 0 0; font-size:12px; font-weight:600; color:var(--blue-ink); text-align:center; opacity:.9;}
+  .nextcard .kicker{color:var(--blue-ink);}
+  .nextcard .promptlink{margin-top:14px; color:var(--blue-ink);}
 </style>
 </head>
 <body>
 <div class="app" id="app"></div>
 <div class="sheet" id="sheet"><div class="sheet-box">
   <img id="sheetimg" alt="결과 카드">
-  <p>길게 눌러 저장하거나, 공유 시트에서 저장할 수 있습니다.</p>
+  <p>길게 눌러 저장하거나, 공유 시트에서 저장할 수 있습니다.<br>아래 「결과 문구 복사」를 누르면 카톡·인스타에 붙여넣을 글도 복사됩니다.</p>
   <button id="sheetclose" type="button">닫기</button>
+</div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="sheet" id="textsheet"><div class="sheet-box">
+  <p class="tx-hint">아래 문구를 길게 눌러 복사한 뒤 카톡·인스타에 붙여넣으세요.</p>
+  <div class="tx-box" id="textbody"></div>
+  <button id="textclose" type="button">닫기</button>
 </div></div>
 <canvas id="sharecanvas" width="1080" height="1350" style="display:none"></canvas>
 <script>
@@ -1023,6 +1082,29 @@ var ICON_ARCHIVE = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><rec
 var ICON_RECORD = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 19V9M12 19V5M19 19v-6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M3 21h18" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>';
 var ICON_HOME = '<svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>';
 
+/* ───────────── 진입 허브 (웹 전용) ───────────── */
+function entryHub() {
+  var h = '<section class="card">';
+  h += '<p class="kicker">공유 · 다른 방법으로 열기</p>';
+  h += '<div class="entry">';
+  h += '<div class="entry-row"><span class="er-k">지금 이 페이지에서</span>'
+    + '<span class="er-s">설치 없이 바로 · 10일 30문항 전부 무료</span></div>';
+  h += '<a class="entry-row link" href="pickle://mini-app?id=5af3fd73-7405-42a3-9675-f357fd0d58cd"><span class="er-k">Pickle 앱 미니앱으로 열기</span>'
+    + '<span class="er-s">Pickle 앱이 깔린 폰에서만 열립니다 · 푼 기록이 앱에 저장됩니다</span></a>';
+  h += '<div class="entry-row dim"><span class="er-k">토스 앱 미니앱 — 준비 중</span>'
+    + '<span class="er-s">앱인토스 등록이 끝나면 이 자리에 링크가 붙습니다</span></div>';
+  h += '</div>';
+  h += '<p class="entry-url">sam10310310310-dotcom.github.io/sy-studio/quiz/</p>';
+  h += '<button class="cta ghost small" data-act="copy-link">공유 링크 복사</button>';
+  h += '</section>';
+  return h;
+}
+
+function copyShareLink() {
+  legacyCopy("https://sam10310310310-dotcom.github.io/sy-studio/quiz/");
+  toast("공유 링크를 복사했습니다 — 카톡·인스타에 붙여넣으세요");
+}
+
 /* ───────────── state & render ───────────── */
 var state = { view: "home", dayId: 1, idx: 0, picked: -1, filter: "전체", summary: false, tab: "home" };
 var app = document.getElementById("app");
@@ -1096,6 +1178,9 @@ function viewHome() {
   h += '<button class="card linkcard tight" data-act="tab" data-tab="archive">'
     + '<span class="lc"><span class="lk">아카이브</span><span class="ls">10일 · 30문제, 전부 무료</span></span>' + CHEV + '</button>';
 
+  if (complete) h += nextCard(day);
+  h += entryHub();
+
   if (outOfRange()) {
     h += '<div class="notecard">10일 세트(12월 6일 ~ 12월 15일)가 끝났습니다. 아카이브에서 모든 세트를 다시 볼 수 있습니다.</div>';
   }
@@ -1165,7 +1250,8 @@ function viewReveal() {
   if (last) {
     h += resultBlock(day);
     h += '<div class="actions"><button class="cta" data-act="share">결과 카드 저장·공유</button>'
-      + '<button class="cta ghost" data-act="tab" data-tab="home">홈으로</button></div>';
+      + '<button class="cta ghost" data-act="copy" data-day="' + day.id + '">결과 문구 보기·복사</button></div>';
+    h += nextCard(day);
     h += '<p class="foot">기록은 미니앱에 저장됩니다. 앱을 닫아도 남습니다.</p>';
   } else {
     h += '<button class="cta" data-act="next">다음 문제</button>';
@@ -1208,8 +1294,41 @@ function viewResult() {
   h += '<p class="lede">' + esc(day.series) + ' · ' + esc(day.place) + '</p>';
   h += resultBlock(day);
   h += '<div class="actions"><button class="cta" data-act="share">결과 카드 저장·공유</button>'
-    + '<button class="cta ghost" data-act="tab" data-tab="archive">아카이브 보기</button></div>';
+    + '<button class="cta ghost" data-act="copy" data-day="' + day.id + '">결과 문구 보기·복사</button></div>';
+  h += nextCard(day);
+  h += '<p class="foot">매일 3문제 · 실제 결정과 비교하는 퀴즈</p>';
   h += '</div>';
+  return h;
+}
+
+/* ───────────── 다음 세트 추천 ───────────── */
+function nextDayOf(day) {
+  var n = dayById(day.id + 1);
+  return n || null;
+}
+
+function nextCard(day) {
+  var n = nextDayOf(day);
+  var h = '';
+  if (n) {
+    var about = (n.date > TODAY_STR) ? "내일의 세트" : "다음 세트";
+    h += '<section class="card nextcard">';
+    h += '<p class="kicker">' + about + '</p>';
+    h += '<div class="nx-top"><span class="pill">Day ' + n.id + '</span><span class="muted">' + esc(n.series) + '</span></div>';
+    h += '<p class="nx-theme">' + esc(n.theme) + '</p>';
+    h += '<p class="nx-sub">' + esc(n.sub) + '</p>';
+    h += '<button class="cta small" data-act="start-next" data-day="' + n.id + '">미리 풀기</button>';
+    h += '<p class="nx-note">하루 3문제 · 3분이면 끝</p>';
+    h += '</section>';
+  } else if (day.id >= 10) {
+    h += '<section class="card nextcard">';
+    h += '<p class="kicker">10일 완주</p>';
+    h += '<p class="nx-theme">30문항을 모두 열어 두었습니다</p>';
+    h += '<p class="nx-sub">아카이브에서 못 푼 세트를 골라 풀거나, 다음 시즌에 넣고 싶은 결정 사례를 보내 주세요.</p>';
+    h += '<button class="cta small" data-act="tab" data-tab="archive">아카이브에서 고르기</button>';
+    h += '<a class="promptlink" href="prompt:결정퀴즈 다음 시즌에 넣고 싶은 기업의 결정 사례가 있어. 「결정의 순간」으로 만들어줘.">다음 시즌 결정 사례 보내기</a>';
+    h += '</section>';
+  }
   return h;
 }
 
@@ -1390,11 +1509,77 @@ app.addEventListener("click", function (e) {
     render();
   } else if (act === "share") {
     shareCard(curDay());
+  } else if (act === "copy") {
+    var cd = dayById(Number(el.getAttribute("data-day"))) || curDay();
+    copyResultText(cd);
+  } else if (act === "start-next") {
+    var nid = Number(el.getAttribute("data-day"));
+    var nd = dayById(nid);
+    if (nd) startDay(nid, firstUnanswered(nd));
+  } else if (act === "copy-link") {
+    copyShareLink();
   } else if (act === "share-record") {
     var sd = shareTargetDay();
     if (sd) shareCard(sd);
   }
 });
+
+/* ───────────── 공유 문구 · 복사 ───────────── */
+var SHARE_URL = "https://sam10310310310-dotcom.github.io/sy-studio/quiz/";
+
+function toast(msg) {
+  var t = document.getElementById("toast");
+  if (!t) return;
+  t.textContent = msg;
+  t.className = "toast on";
+  clearTimeout(toast._t);
+  toast._t = setTimeout(function () { t.className = "toast"; }, 2400);
+}
+
+function shareText(day) {
+  var sc = dayScore(day), st = streak();
+  var lines = [];
+  lines.push("결정퀴즈 Day " + day.id + " · " + day.series);
+  lines.push("「" + day.theme + "」 3문제 중 " + sc + "문제 정답" + (st > 0 ? " · 연속 " + st + "일" : ""));
+  lines.push("");
+  lines.push("오늘의 3원칙");
+  for (var i = 0; i < day.principles.length; i++) {
+    lines.push("0" + (i + 1) + " " + day.principles[i]);
+  }
+  lines.push("");
+  lines.push("실제 기업의 결정과 내 선택을 비교하는 퀴즈. 하루 3문제, 3분.");
+  lines.push(SHARE_URL);
+  return lines.join("\n");
+}
+
+function legacyCopy(txt) {
+  try {
+    var ta = document.createElement("textarea");
+    ta.value = txt;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-1000px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try { ta.setSelectionRange(0, ta.value.length); } catch (e) {}
+    var ok = false;
+    try { ok = document.execCommand("copy"); } catch (e2) { ok = false; }
+    document.body.removeChild(ta);
+    return ok;
+  } catch (e3) { return false; }
+}
+
+function copyResultText(day) {
+  if (!day) return;
+  var txt = shareText(day);
+  var body = document.getElementById("textbody");
+  var sheet = document.getElementById("textsheet");
+  if (!body || !sheet) return;
+  body.textContent = txt;
+  sheet.className = "sheet on";
+  legacyCopy(txt);
+}
 
 /* ───────────── share card ───────────── */
 function roundRect(g, x, y, w, h, r) {
@@ -1480,9 +1665,9 @@ function shareCard(day) {
   /* bottom */
   g.fillStyle = "#9AA4B2"; g.font = '500 26px Pretendard, -apple-system, sans-serif';
   g.textAlign = "center";
-  g.fillText("매일 3문제 · 실제 결정과 비교하는 퀴즈", W / 2, H - 128);
-  g.fillStyle = "#3182F6"; g.font = '700 26px Pretendard, -apple-system, sans-serif';
-  g.fillText("SY STUDIO · 「결정의 순간」", W / 2, H - 86);
+  g.fillText("매일 3문제 · 3분 · 실제 결정과 비교하는 퀴즈", W / 2, H - 128);
+  g.fillStyle = "#3182F6"; g.font = '700 24px Pretendard, -apple-system, sans-serif';
+  g.fillText("결정퀴즈 — sam10310310310-dotcom.github.io/sy-studio/quiz/", W / 2, H - 86);
   g.textAlign = "left";
 
   var url;
@@ -1510,6 +1695,12 @@ function shareCard(day) {
   function hide() { if (sheet) sheet.className = "sheet"; }
   if (close) close.addEventListener("click", hide);
   if (sheet) sheet.addEventListener("click", function (e) { if (e.target === sheet) hide(); });
+
+  var ts = document.getElementById("textsheet");
+  var tc = document.getElementById("textclose");
+  function thide() { if (ts) ts.className = "sheet"; }
+  if (tc) tc.addEventListener("click", thide);
+  if (ts) ts.addEventListener("click", function (e) { if (e.target === ts) thide(); });
 })();
 
 state.dayId = todayDay().id;
@@ -1519,7 +1710,8 @@ window.QZ = {
   DAYS: DAYS,
   getAns: getAns, setAns: setAns,
   dayScore: dayScore, isComplete: isComplete, streak: streak,
-  totals: totals, seriesStats: seriesStats, todayDay: todayDay
+  totals: totals, seriesStats: seriesStats, todayDay: todayDay,
+  nextDayOf: nextDayOf, shareText: shareText
 };
 </script>
 </body>

@@ -214,6 +214,20 @@ p{margin:0 0 1.1em}
 }
 .author-box p{margin:0;font-size:14px;color:var(--muted);line-height:1.7}
 .author-box b{color:var(--ivory);display:block;margin-bottom:3px;font-size:15px}
+/* 결정퀴즈 유입 한 줄 */
+.quiz-line{
+  display:flex;gap:16px;align-items:baseline;margin:34px 0 0;padding:16px 18px;
+  border-left:2px solid rgba(200,162,74,.55);background:var(--panel);
+}
+.quiz-line .k{
+  flex:0 0 auto;font-size:11.5px;letter-spacing:.12em;color:var(--gold-2);
+  font-family:var(--display);text-transform:none;
+}
+.quiz-line p{margin:0;font-size:14px;color:var(--muted);line-height:1.65}
+.quiz-line a{color:var(--ivory);text-decoration:underline;text-underline-offset:3px;text-decoration-color:rgba(200,162,74,.5)}
+.quiz-line a:hover{color:var(--gold-bright)}
+@media(max-width:640px){.quiz-line{flex-direction:column;gap:6px}}
+
 .related{margin-top:56px;padding-top:34px;border-top:1px solid var(--line-soft)}
 .related h2{font-size:20px;margin-bottom:20px}
 .related ul{list-style:none;margin:0;padding:0;display:grid;gap:12px}

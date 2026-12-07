@@ -181,7 +181,7 @@ FOOTER = """</main>
           <em>10 channels · One studio</em>
         </span>
       </a>
-      <p class="footer-line">한국어로 깊게, 무언어로 넓게. 여섯 개의 상영관과 네 개의 글로벌 채널을 가진 한국의 방송국.</p>
+      <p class="footer-line">한국어로 깊게, 무언어로 넓게. 여섯 개의 상영관과 다섯 개의 글로벌 채널을 가진 한국의 방송국.</p>
     </div>
     <nav class="footer-links" aria-label="채널 링크">
       <p class="footer-title">채널</p>
@@ -490,7 +490,7 @@ POST_BODY = """<div class="wrap">
 
         <div class="author-box">
           <span class="mark" aria-hidden="true">SY</span>
-          <p><b>SY STUDIO</b>여섯 개의 한국어 채널과 네 개의 글로벌 채널을 운영하는 스튜디오입니다. 한국어로 깊게, 무언어로 넓게 — 채널 운영과 제작 과정을 이 블로그에 기록합니다.</p>
+          <p><b>SY STUDIO</b>여섯 개의 한국어 채널과 다섯 개의 글로벌 채널을 운영하는 스튜디오입니다. 한국어로 깊게, 무언어로 넓게 — 채널 운영과 제작 과정을 이 블로그에 기록합니다.</p>
         </div>
       </div>
 
@@ -545,9 +545,9 @@ def build_index(site, posts):
     }, ensure_ascii=False)
     hv = head_values(
         site, title="SY STUDIO 블로그 — 채널 운영 · 제작기 · 편성 안내",
-        desc="여섯 개의 한국어 채널과 네 개의 글로벌 채널을 운영하는 SY STUDIO의 블로그. 채널 소개, 쇼츠 전략, 비즈니스 다큐와 결정퀴즈, 수면 사운드와 AI 음원 제작기를 기록합니다.",
+        desc="여섯 개의 한국어 채널과 다섯 개의 글로벌 채널을 운영하는 SY STUDIO의 블로그. 채널 소개, 쇼츠 전략, 비즈니스 다큐와 결정퀴즈, 수면 사운드와 AI 음원 제작기를 기록합니다.",
         canonical=url, ogtype="website", ogtitle="SY STUDIO 블로그",
-        ogimage="assets/poster.jpg", ogimagealt="SY STUDIO — 여섯 개의 상영관, 네 개의 글로벌 채널",
+        ogimage="assets/poster.jpg", ogimagealt="SY STUDIO — 여섯 개의 상영관, 다섯 개의 글로벌 채널",
         up=up, jsonld=f'<script type="application/ld+json">{jsonld}</script>')
 
     cards = []

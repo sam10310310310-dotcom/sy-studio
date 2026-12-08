@@ -199,12 +199,12 @@ const SCHEDULE = [
 /* ---------- 언어 ---------- */
 const META = {
   ko: {
-    title: 'SY STUDIO — 여섯 개의 상영관, 네 개의 글로벌 채널',
-    desc: 'SY STUDIO는 한국어 6채널(CH 01~06)과 글로벌 4채널(미국·일본·인도·중화권)까지 열 개의 채널을 운영하는 방송국입니다. 매일 18:00 편성표, 평일 20:30 비즈니스 다큐, 무언어 10초, 한국의 밤을 담은 수면 시네마, 공식 기록만 다루는 스타·패션 아카이브.'
+    title: 'SY STUDIO — 일곱 개의 상영관, 여섯 개의 글로벌 채널',
+    desc: 'SY STUDIO는 한국어 7채널(CH 01~06·SY-X)과 글로벌 6채널(미국·일본·인도·중화권·영어권·스페인어권)까지 열세 개의 채널을 운영하는 방송국입니다. 매일 18:00 편성표, 평일 20:30 비즈니스 다큐, 무언어 10초, 한국의 밤을 담은 수면 시네마, 공식 기록만 다루는 스타·패션 아카이브, 수·토 20:00 가상 밴드 SY-X.'
   },
   en: {
-    title: 'SY STUDIO — Six screens. Four global channels.',
-    desc: 'SY STUDIO runs ten YouTube channels: six in Korean — a daily 18:00 lineup, weekday business documentaries, wordless 10-second shorts, Korean sleep cinema, a verified entertainment archive and a fashion-brand history archive — plus four global desks in English, Japanese, Hindi and Chinese.'
+    title: 'SY STUDIO — Seven screens. Six global channels.',
+    desc: 'SY STUDIO runs thirteen YouTube channels: seven in Korean — a daily 18:00 lineup, weekday business documentaries, wordless 10-second shorts, Korean sleep cinema, a verified entertainment archive, a fashion-brand history archive and the virtual K-pop band SY-X — plus six global desks: English, Japanese, Hindi, Chinese, Spanish and the English longform channel SEOUL SIGNAL.'
   }
 };
 

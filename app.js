@@ -74,6 +74,20 @@ const CHANNELS = {
     name: { ko: 'SEOUL SIGNAL', en: 'SEOUL SIGNAL' },
     handle: '@TheSeoulSignal',
     url: 'https://www.youtube.com/channel/UCwonGLZOxJJCNRyNk49VcTQ'
+  },
+  /* 글로벌 6 — 스페인어권 더빙·자막 — 2026-12-09 개설 */
+  ch12: {
+    code: 'G6',
+    name: { ko: 'SY Español', en: 'SY Español' },
+    handle: '@SYEspanolStudio',
+    url: 'https://www.youtube.com/channel/UChbOkJpPG0c0QhmfbnKO-Bw'
+  },
+  /* CH 07 — 가상 K-POP 밴드 음악·콘서트 — 2026-12-09 개설 */
+  ch13: {
+    code: 'CH 07',
+    name: { ko: 'SY-X', en: 'SY-X' },
+    handle: '@SYXBand',
+    url: 'https://www.youtube.com/channel/UCy4iZAXP2hEpKG-M-d9p1QA'
   }
 };
 
@@ -158,6 +172,16 @@ const SCHEDULE = [
           { ko: 'CH 02 · 쇼츠', en: 'CH 02 · Shorts' },
           { ko: '1분 결정', en: '1-Minute Decision' },
           { ko: '45초 재편집', en: '45-second cut' })
+      : null)
+  },
+  {
+    time: '20:00',
+    tz: { ko: '06:00 EST', en: '06:00 EST' },
+    cells: DAYS.map((_, i) => (i === 2 || i === 5)
+      ? cell('ch13',
+          { ko: 'CH 07 · SY-X', en: 'CH 07 · SY-X' },
+          i === 2 ? { ko: '새 싱글', en: 'New single' } : { ko: '콘서트 세트', en: 'Concert set' },
+          { ko: '가상 K-POP 밴드', en: 'Virtual K-pop band' })
       : null)
   },
   {

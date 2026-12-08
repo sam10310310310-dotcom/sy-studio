@@ -30,6 +30,9 @@
   --ch04:#6C7FC0;
   --ch04-bg:rgba(43,58,103,.34);
   --ch04-bd:rgba(108,127,192,.45);
+  --ch13:#B07CFF;
+  --ch13-bg:rgba(124,92,255,.16);
+  --ch13-bd:rgba(176,124,255,.48);
 
   --sans:"Pretendard Variable",Pretendard,"Inter",-apple-system,BlinkMacSystemFont,system-ui,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
   --display:"Cormorant Garamond","Noto Serif KR",serif;
@@ -848,6 +851,7 @@ html[lang="en"] .poster-en{display:none}
 .legend-ch02{--c:var(--ch02)}
 .legend-ch03{--c:var(--ch03)}
 .legend-ch04{--c:var(--ch04)}
+.legend-ch13{--c:var(--ch13)}
 
 .sched-wrap{
   border:1px solid var(--line-soft);
@@ -959,6 +963,7 @@ a.blk:hover,a.blk:focus-visible{
 .blk--ch02{--c:var(--ch02);--bg:var(--ch02-bg);--bd:var(--ch02-bd)}
 .blk--ch03{--c:var(--ch03);--bg:var(--ch03-bg);--bd:var(--ch03-bd)}
 .blk--ch04{--c:var(--ch04);--bg:var(--ch04-bg);--bd:var(--ch04-bd)}
+.blk--ch13{--c:var(--ch13);--bg:var(--ch13-bg);--bd:var(--ch13-bd)}
 .blk--empty{
   border:1px dashed rgba(255,255,255,.055);
   background:transparent;

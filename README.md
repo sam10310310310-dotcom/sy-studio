@@ -33,6 +33,7 @@ SY STUDIO의 공식 웹사이트입니다. GitHub Pages로 배포되며, 별도 
 | `music/` | 1~3호곡 가사 · 음원 재생 페이지 |
 | `quiz/` | 결정퀴즈 웹 버전 (10일 30문항) |
 | `content.css` | 블로그 · 소개 · 문의 · 음악 페이지 공용 스타일 |
+| `de/` · `es/` · `lang.css` | G7 SY Deutsch · G6 SY Español 검색 랜딩 — 공식몰 가격 비교·FAQ(JSON-LD), 현지어 전용 스타일 |
 | `about.html` · `privacy.html` · `contact.html` | 소개 · 개인정보처리방침 · 문의 (AdSense 정책 필수 페이지) |
 | `ads.txt` · `robots.txt` · `sitemap.xml` | AdSense 게시자 확인, 크롤러 안내, 사이트맵 |
 
